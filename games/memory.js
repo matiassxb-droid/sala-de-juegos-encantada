@@ -11,6 +11,7 @@ const ButterflyMemory = (() => {
     ====================================== */
 
     const DIFFICULTIES = {
+ expert:{name:"Jardín de cristal",cards:40,pairs:20,columns:8},master:{name:"Jardín infinito",cards:50,pairs:25,columns:10},
 
         easy: {
             name: "Pequeño jardín",
@@ -60,6 +61,7 @@ const ButterflyMemory = (() => {
     ====================================== */
 
     const COLLECTION = [
+ ...["Corona","Luna","Estrella","Campana","Regalo","Vela","Anillo","Copa","Libro","Sol","Nube","Gema"].map((name,i)=>({id:"new-card-"+i,name,category:"treasure",color:"#c18d9a"})),
 
         {
             id: "rose-butterfly",

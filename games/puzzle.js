@@ -10,7 +10,7 @@ const RoyalPuzzle = (() => {
 
         easy: 4,
         medium: 6,
-        hard: 8
+        hard: 8, expert: 10, master: 12
 
     };
 

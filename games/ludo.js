@@ -829,7 +829,7 @@ const SweetRoyalLudo = (() => {
 
                     step,
 
-                    160
+                    280
 
                 );
 
