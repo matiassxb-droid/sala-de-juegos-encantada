@@ -1847,7 +1847,7 @@ const MemoryArt = (() => {
 
         } else {
 
-            heart(g, 48, 61, 16, C.rose);
+            if(artworkId.startsWith("new-card-")){const i=Number(artworkId.split("-").pop());g.ctx.save();g.ctx.font="36px serif";g.ctx.textAlign="center";g.ctx.fillStyle="#591d35";g.ctx.fillText(["♛","☾","★","♧","◆","♨","◎","♜","▤","☀","☁","✦"][i],48,75);g.ctx.restore();}else heart(g, 48, 61, 16, C.rose);
 
         }
 

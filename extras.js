@@ -34,8 +34,9 @@ const SharedPlaces = (() => {
  r(18,245,120,38,dark);r(22,249,112,30,'#c18d9a');for(let x=30;x<130;x+=20)g.heart(x,263,5,wine);r(25,283,6,16,dark);r(125,283,6,16,dark);
  r(495,247,115,10,dark);r(500,257,8,37,dark);r(597,257,8,37,dark);MemoryArt.drawRosePlanter(g,550,247,.65);
  }}
+ if(place==='cottage')VillageV5.drawDecor(g);
  for(const [i,b] of Object.values(characters).entries()){BunnyCharacters.render(b,t);g.ctx.drawImage(b.renderer.canvas,260+i*75,place==='garden'||place==='fountain'?255:245,75,75)} }
- if(place==='cottage'){btn('Cambiar papel tapiz',()=>{settings.color=(settings.color+1)%4;change()},controls);for(const [id,label] of [['bed','Cama'],['table','Mesa con rosas']])btn(label,()=>{settings.items[id]=!(settings.items[id]??(id==='bed'));change()},controls)}
+ if(place==='cottage'){VillageV5.decorate(g,controls,change);btn('Cambiar papel tapiz',()=>{settings.color=(settings.color+1)%4;change()},controls);for(const [id,label] of [['bed','Cama'],['table','Mesa con rosas']])btn(label,()=>{settings.items[id]=!(settings.items[id]??(id==='bed'));change()},controls)}
  if(place==='garden'){
  const hint=add('p','Selecciona una decoración para empezar.',controls);hint.className='garden-hint';
  for(const [id,label] of [['bench','Banco'],['flowers','Flores'],...Object.values(ButterflyMemory.REWARDS).map(r=>[r.id,r.name])]){

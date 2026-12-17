@@ -6,7 +6,7 @@
 const RosewoodVillage = (() => {
 
     const W = 640;
-    const H = 530;
+    const H = 750;
 
     const D = VillageDecorations;
     const B = VillageBuildings;
@@ -29,6 +29,8 @@ const RosewoodVillage = (() => {
     ====================================== */
 
     const places = [
+ {id:"church",name:"Iglesia del Rosal",description:"Un lugar para celebrar juntos",x:105,y:665,w:130,h:120,entranceX:170,entranceY:682},
+ {id:"homeshop",name:"Tienda del Hogar",description:"Compra decoraciones con monedas",x:410,y:665,w:130,h:100,entranceX:475,entranceY:682},
 
         {
             id: "cottage",
@@ -180,6 +182,7 @@ const RosewoodVillage = (() => {
             layer.ctx.drawImage(mask.canvas,0,0,W,H); layer.ctx.globalCompositeOperation='source-over';
             bg.drawLayer(layer);
         }
+        trail([[320,530],[320,700],[170,700]],26,19);trail([[320,700],[475,700]],26,20);
         trail([[320,140],[310,190],[320,260],[340,340],[310,410],[320,530]],28,10);
         trail([[98,246],[110,264],[205,255],[320,270],[420,260],[538,264],[538,246]],26,11);
         trail([[99,380],[100,401],[210,399],[310,410],[420,400],[537,383],[537,365]],25,12);
@@ -346,6 +349,7 @@ const RosewoodVillage = (() => {
         /* OBJETOS ORDENADOS POR PROFUNDIDAD */
 
         const objects = [];
+ for(const p of places.filter(p=>["church","homeshop"].includes(p.id))) objects.push({y:p.y,draw:()=>{VillageV5.build(g,p.x,p.y,p.id);label(p.name,p.x+65,p.y-125);}});
 
         trees.forEach(tree => {
 
@@ -615,7 +619,7 @@ const RosewoodVillage = (() => {
 
         const solidBuildings = places.filter(place =>
 
-            ["cottage", "puzzle", "ludo", "boutique"]
+            ["cottage", "puzzle", "ludo", "boutique", "church", "homeshop"]
 
                 .includes(place.id)
 

@@ -1147,6 +1147,7 @@ const RoyalGallery = (() => {
         );
 
         const difficulties = [
+ {id:"expert",name:"Gran desafío",pieces:100,symbol:"♡ ♡ ♡ ♡"}, {id:"master",name:"Maestría",pieces:144,symbol:"♡ ♡ ♡ ♡ ♡"},
 
             {
                 id: "easy",

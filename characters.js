@@ -141,6 +141,7 @@ const BunnyCharacters = (() => {
     ========================================== */
 
     const accessories = {
+ bride:{name:"Vestido de novia"}, groom:{name:"Traje de novio"},
 
         none: {
             name: "Sin accesorio"
@@ -1246,6 +1247,7 @@ const BunnyCharacters = (() => {
     ========================================== */
 
     function drawAccessory(g, x, y, key) {
+ if(key==="bride"){g.polygon([[x-10,y-3],[x+10,y-3],[x+23,y+28],[x-23,y+28]],"#fff4e5");g.rect(x-10,y+5,20,4,"#c18d9a");g.heart(x,y+2,4,"#c18d9a");} if(key==="groom"){g.polygon([[x-15,y-3],[x+15,y-3],[x+19,y+23],[x-19,y+23]],"#49302b");g.polygon([[x-7,y-3],[x+7,y-3],[x,y+16]],"#fff4e5");g.rect(x-7,y,14,4,"#591d35");}
 
         /* COLLAR DE PERLAS */
 

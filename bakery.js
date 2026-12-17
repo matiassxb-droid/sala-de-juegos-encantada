@@ -1166,9 +1166,9 @@ const VintageBakery = (() => {
                     const angle =
                         index * Math.PI * 2 / group.length;
 
-                    offsetX = Math.cos(angle) * 9;
+                    offsetX = Math.cos(angle) * 4;
 
-                    offsetY = Math.sin(angle) * 9;
+                    offsetY = Math.sin(angle) * 4;
 
                 }
 

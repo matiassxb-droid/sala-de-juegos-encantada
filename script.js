@@ -1267,6 +1267,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
 
+        if (["church","homeshop"].includes(place)) { showScreen("shared"); VillageV5.open(place,characters,enterVillage); return; }
         if (["cottage","garden","boutique","fountain"].includes(place)) {
             try { showScreen("shared"); SharedPlaces.open(place, characters, enterVillage); }
             catch(error) { SharedPlaces.close(); enterVillage(); document.getElementById("village-message").textContent = error.message; }

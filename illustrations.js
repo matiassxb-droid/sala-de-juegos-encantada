@@ -1104,6 +1104,7 @@ const GalleryIllustrations = (() => {
     ====================================== */
 
     const collection = [
+ ...["Capilla de rosas","Luna sobre el lago","Castillo de primavera","Jardín de estrellas"].map((title,i)=>({id:"new-"+i,title,description:"Una nueva escena encantada",draw:g=>{g.rect(0,0,384,384,["#e8c9ce","#8588aa","#c9dfcc","#525477"][i]);g.circle(290,75,42,"#fff4e5");g.ellipse(192,330,210,100,"#788064");if(i%2===0){VillageV5.build(g,127,270,"church");}else{g.ellipse(192,265,150,65,"#a8c9cc");for(let j=0;j<12;j++)g.line(65+j*19,250+j%3*12,80+j*19,250+j%3*12,"#fff4e5",2);}for(let j=0;j<35;j++)g.flower(12+(j*47)%360,290+(j*19)%90,["#c18d9a","#fff4e5","#b49a68"][j%3],"#591d35",4);}})),
 
         {
             id: "rosewood",
