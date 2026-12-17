@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>La Sala de Juegos Encantada</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="bakery.css">
+    <link rel="stylesheet" href="butterfly-garden.css">
+
+</head>
+
+<body>
+
+    <div class="paper-texture"></div>
+
+    <header class="main-header">
+
+        <div class="ornament">❦</div>
+
+        <p class="edition">LA COLECCIÓN VINTAGE</p>
+
+        <h1>La Sala de Juegos Encantada</h1>
+
+        <p class="subtitle">
+            Dos corazones, un mundo mágico.
+        </p>
+
+        <div class="divider"></div>
+
+    </header>
+
+    <main>
+
+        <!-- GUARDARROPA -->
+
+        <section id="wardrobe-screen" class="studio">
+
+            <div class="section-heading">
+
+                <span>CAPÍTULO I</span>
+
+                <h2>El Pequeño Guardarropa</h2>
+
+                <p>Viste a tus pequeños compañeros con amor.</p>
+
+            </div>
+
+            <div class="characters-container">
+
+                <!-- JUGADOR UNO -->
+
+                <article class="character-card rose-card">
+
+                    <span class="corner top-left"></span>
+                    <span class="corner top-right"></span>
+                    <span class="corner bottom-left"></span>
+                    <span class="corner bottom-right"></span>
+
+                    <p class="character-number">
+                        No. 01 · JUGADOR UNO
+                    </p>
+
+                    <input
+                        class="character-name"
+                        id="rosie-name"
+                        value="Rosie"
+                        maxlength="24"
+                        aria-label="Nombre del primer conejito"
+                        autocomplete="off">
+
+                    <p class="character-description">
+                        La pequeña rosa
+                    </p>
+
+                    <div class="portrait">
+
+                        <div class="portrait-background"></div>
+
+                        <button
+                            id="rosie"
+                            class="bunny"
+                            aria-label="Acariciar al primer conejito">
+                        </button>
+
+                        <div
+                            class="speech-bubble"
+                            id="rosie-message"
+                            aria-live="polite">
+                        </div>
+
+                    </div>
+
+                    <p class="portrait-caption">
+                        Toca suavemente a tu conejito
+                    </p>
+
+                    <div class="wardrobe-heading">
+
+                        <span>❦</span>
+
+                        <h3>Guardarropa vintage</h3>
+
+                        <span>❦</span>
+
+                    </div>
+
+                    <div
+                        class="wardrobe"
+                        id="rosie-wardrobe">
+                    </div>
+
+                    <button
+                        class="save-button"
+                        data-save="rosie">
+
+                        Guardar apariencia
+
+                    </button>
+
+                    <p
+                        class="save-status"
+                        id="rosie-status"
+                        aria-live="polite">
+                    </p>
+
+                </article>
+
+                <!-- JUGADOR DOS -->
+
+                <article class="character-card cherry-card">
+
+                    <span class="corner top-left"></span>
+                    <span class="corner top-right"></span>
+                    <span class="corner bottom-left"></span>
+                    <span class="corner bottom-right"></span>
+
+                    <p class="character-number">
+                        No. 02 · JUGADOR DOS
+                    </p>
+
+                    <input
+                        class="character-name"
+                        id="cherry-name"
+                        value="Cherry"
+                        maxlength="24"
+                        aria-label="Nombre del segundo conejito"
+                        autocomplete="off">
+
+                    <p class="character-description">
+                        La pequeña cereza
+                    </p>
+
+                    <div class="portrait">
+
+                        <div class="portrait-background"></div>
+
+                        <button
+                            id="cherry"
+                            class="bunny"
+                            aria-label="Acariciar al segundo conejito">
+                        </button>
+
+                        <div
+                            class="speech-bubble"
+                            id="cherry-message"
+                            aria-live="polite">
+                        </div>
+
+                    </div>
+
+                    <p class="portrait-caption">
+                        Toca suavemente a tu conejito
+                    </p>
+
+                    <div class="wardrobe-heading">
+
+                        <span>❦</span>
+
+                        <h3>Guardarropa vintage</h3>
+
+                        <span>❦</span>
+
+                    </div>
+
+                    <div
+                        class="wardrobe"
+                        id="cherry-wardrobe">
+                    </div>
+
+                    <button
+                        class="save-button"
+                        data-save="cherry">
+
+                        Guardar apariencia
+
+                    </button>
+
+                    <p
+                        class="save-status"
+                        id="cherry-status"
+                        aria-live="polite">
+                    </p>
+
+                </article>
+
+            </div>
+
+            <section class="journey">
+
+                <div class="journey-ornament">❦</div>
+
+                <h2>Nuestra pequeña aventura nos espera</h2>
+
+                <p>
+                    Un pueblo mágico, dulces recuerdos
+                    y un mundo para descubrir juntos.
+                </p>
+
+                <button
+                    id="continue-button"
+                    class="continue-button">
+
+                    Continuar →
+
+                </button>
+
+                <p
+                    id="journey-message"
+                    class="journey-message"
+                    aria-live="polite">
+                </p>
+
+            </section>
+
+        </section>
+
+        <!-- PUEBLO -->
+
+        <section id="village-screen" class="studio" hidden>
+
+            <div class="section-heading">
+
+                <span>CAPÍTULO II</span>
+
+                <h2>Villa Rosal</h2>
+
+                <p>
+                    Un pequeño mundo que nos pertenece.
+                </p>
+
+            </div>
+
+            <!-- BARRA SUPERIOR -->
+
+            <div class="village-toolbar">
+
+                <button
+                    id="back-wardrobe"
+                    class="small-button">
+
+                    ← Guardarropa
+
+                </button>
+
+                <div class="player-selection">
+
+                    <button
+                        class="player-button selected"
+                        data-village-player="0">
+
+                        <span class="player-dot rose-dot"></span>
+
+                        <span id="village-name-one">
+                            Rosie
+                        </span>
+
+                    </button>
+
+                    <button
+                        class="player-button"
+                        data-village-player="1">
+
+                        <span class="player-dot cherry-dot"></span>
+
+                        <span id="village-name-two">
+                            Cherry
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <span class="mode-badge">
+                    MODO LOCAL
+                </span>
+
+            </div>
+
+            <!-- ESCENARIO -->
+
+            <div class="village-frame">
+
+                <div id="village-canvas-container"></div>
+
+            </div>
+
+            <!-- UBICACIÓN ACTUAL -->
+
+            <div class="location-panel">
+
+                <div class="location-decoration">
+                    ❦
+                </div>
+
+                <div>
+
+                    <small>TU UBICACIÓN</small>
+
+                    <h3 id="village-location">
+                        Explorando Villa Rosal
+                    </h3>
+
+                </div>
+
+                <button
+                    id="village-enter"
+                    class="small-button"
+                    disabled>
+
+                    Acércate a un lugar
+
+                </button>
+
+            </div>
+
+            <p
+                id="village-message"
+                class="village-message"
+                aria-live="polite">
+            </p>
+
+            <!-- CONTROLES -->
+
+            <div class="village-controls">
+
+                <div class="keyboard-guide">
+
+                    <h3>Pequeñas aventuras</h3>
+
+                    <p>
+                        Usa las flechas o WASD para caminar.
+                    </p>
+
+                    <p>
+                        Presiona 1 o 2 para cambiar de conejito.
+                    </p>
+
+                    <p>
+                        Presiona E para entrar a un lugar.
+                    </p>
+
+                    <p>
+                        También puedes tocar el escenario.
+                    </p>
+
+                </div>
+
+                <div class="direction-pad">
+
+                    <button
+                        class="direction up"
+                        data-move="arrowup"
+                        aria-label="Arriba">
+
+                        ▲
+
+                    </button>
+
+                    <button
+                        class="direction left"
+                        data-move="arrowleft"
+                        aria-label="Izquierda">
+
+                        ◀
+
+                    </button>
+
+                    <div class="direction-center">
+
+                        ♡
+
+                    </div>
+
+                    <button
+                        class="direction right"
+                        data-move="arrowright"
+                        aria-label="Derecha">
+
+                        ▶
+
+                    </button>
+
+                    <button
+                        class="direction down"
+                        data-move="arrowdown"
+                        aria-label="Abajo">
+
+                        ▼
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- GUÍA DEL PUEBLO -->
+
+            <div class="village-guide">
+
+                <div class="section-heading">
+
+                    <span>GUÍA DEL PUEBLO</span>
+
+                    <h2>Lugares por descubrir</h2>
+
+                </div>
+
+                <div class="places-grid">
+
+                    <article class="place-card">
+
+                        <span class="place-number">01</span>
+
+                        <h3>Casita del Rosal</h3>
+
+                        <p>Nuestra pequeña casita.</p>
+
+                        <small>NUESTRO HOGAR</small>
+
+                    </article>
+
+                    <article class="place-card">
+
+                        <span class="place-number">02</span>
+
+                        <h3>La Pastelería Antigua</h3>
+
+                        <p>Ludo Real de Pastelitos.</p>
+
+                        <small>MINIJUEGO · DISPONIBLE</small>
+
+                    </article>
+
+                    <article class="place-card">
+
+                        <span class="place-number">03</span>
+
+                        <h3>La Galería Real</h3>
+
+                        <p>Rompecabezas cooperativos.</p>
+
+                        <small>MINIJUEGO · DISPONIBLE</small>
+
+                    </article>
+
+                    <article class="place-card">
+
+                        <span class="place-number">04</span>
+
+                        <h3>Jardín de Mariposas</h3>
+
+                        <p>Encuentra las parejas.</p>
+
+                        <small>MINIJUEGO · DISPONIBLE</small>
+
+                    </article>
+
+                    <article class="place-card">
+
+                        <span class="place-number">05</span>
+
+                        <h3>La Pequeña Boutique</h3>
+
+                        <p>Accesorios y tesoros.</p>
+
+                        <small>COLECCIÓN</small>
+
+                    </article>
+
+                    <article class="place-card">
+
+                        <span class="place-number">06</span>
+
+                        <h3>El Jardín Secreto</h3>
+
+                        <p>Nuestro jardín compartido.</p>
+
+                        <small>NUESTRO JARDÍN</small>
+
+                    </article>
+
+                    <article class="place-card">
+
+                        <span class="place-number">07</span>
+
+                        <h3>La Fuente de los Deseos</h3>
+
+                        <p>Deseos y recompensas.</p>
+
+                        <small>RECOMPENSAS</small>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- THE GALERÍA REAL -->
+
+        <section id="gallery-screen" hidden>
+
+            <div id="gallery-container"></div>
+
+        </section>
+
+        <!-- THE PASTELERÍA -->
+
+        <section id="bakery-screen" hidden>
+
+            <div id="bakery-container"></div>
+
+        </section>
+
+        <!-- MARIPOSAS -->
+
+        <section id="butterfly-screen" hidden>
+
+            <div id="butterfly-container"></div>
+
+        </section>
+
+    <section id="shared-screen" hidden><div id="shared-container"></div></section>
+    </main>
+
+    <footer>
+
+        <div class="ornament">❦</div>
+
+        <p>La Sala de Juegos Encantada</p>
+
+        <small>Hecho para dos corazones.</small>
+
+    </footer>
+
+    <!-- MOTOR GRÁFICO -->
+
+    <script src="palette.js"></script>
+
+    <script src="engine.js"></script>
+
+    <!-- PERSONAJES -->
+
+    <script src="characters.js"></script>
+
+    <script src="expressions.js"></script>
+
+    <!-- MUNDO -->
+
+    <script src="decorations.js"></script>
+
+    <script src="buildings.js"></script>
+
+    <script src="village.js"></script>
+
+    <!-- ILUSTRACIONES -->
+
+    <script src="illustrations.js"></script>
+
+    <!-- MOTORES DE MINIJUEGOS -->
+
+    <script src="games/puzzle.js"></script>
+
+    <script src="games/ludo.js"></script>
+
+    <script src="games/memory.js"></script>
+
+    <!-- THE GALERÍA REAL -->
+
+    <script src="gallery.js"></script>
+
+    <!-- SWEET ROYAL LUDO ART -->
+
+    <script src="ludo-art.js"></script>
+
+    <!-- THE PASTELERÍA -->
+
+    <script src="bakery.js"></script>
+
+    <!-- MARIPOSAS ART -->
+
+    <script src="memory-art.js"></script>
+
+    <!-- MARIPOSAS -->
+
+    <script src="butterfly-garden.js"></script>
+
+    <!-- PROGRAMA PRINCIPAL -->
+
+    <script src="extras.js"></script>
+    <script src="audio.js"></script>
+    <script src="online.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

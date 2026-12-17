@@ -1,0 +1,1849 @@
+/* ==========================================
+   THE ENCHANTED PLAYROOM
+   THE VINTAGE BAKERY
+   SWEET ROYAL LUDO
+========================================== */
+
+.vintage-bakery {
+
+    --bakery-burgundy: #591d35;
+    --bakery-dark-wine: #361421;
+    --bakery-wine: #81445a;
+    --bakery-rose: #c18d9a;
+    --bakery-pink: #dfb4bb;
+    --bakery-cream: #f1e3ce;
+    --bakery-ivory: #fff4e5;
+    --bakery-beige: #d9c5ab;
+    --bakery-chocolate: #49302b;
+    --bakery-wood: #88634f;
+    --bakery-gold: #b49a68;
+    --bakery-light-gold: #e4cea0;
+    --bakery-olive: #788064;
+
+    position: relative;
+
+    width: min(1120px, 96%);
+
+    margin: 30px auto;
+
+    padding: 24px;
+
+    box-sizing: border-box;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: var(--bakery-chocolate);
+
+    background:
+
+        radial-gradient(
+            ellipse at top,
+            #fff8eb,
+            #f1e3ce 65%,
+            #e1cbb2
+        );
+
+    border: 7px solid var(--bakery-wood);
+
+    outline: 2px solid var(--bakery-gold);
+
+    box-shadow:
+
+        inset 0 0 0 3px var(--bakery-light-gold),
+
+        0 15px 45px #261c2255;
+
+}
+
+.vintage-bakery *,
+.vintage-bakery *::before,
+.vintage-bakery *::after {
+
+    box-sizing: border-box;
+
+}
+
+.vintage-bakery button {
+
+    font-family: inherit;
+
+}
+
+.vintage-bakery canvas {
+
+    display: block;
+
+    image-rendering: pixelated;
+
+}
+
+.vintage-bakery [hidden] {
+
+    display: none !important;
+
+}
+
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+.bakery-header {
+
+    position: relative;
+
+    text-align: center;
+
+    padding: 25px 15px 30px;
+
+}
+
+.bakery-back {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    padding: 9px 15px;
+
+    background: var(--bakery-cream);
+
+    color: var(--bakery-burgundy);
+
+    border: 1px solid var(--bakery-gold);
+
+    cursor: pointer;
+
+    font-size: 13px;
+
+    transition: background .2s;
+
+}
+
+.bakery-back:hover {
+
+    background: var(--bakery-pink);
+
+}
+
+.bakery-ornament {
+
+    font-size: 40px;
+
+    color: var(--bakery-gold);
+
+    line-height: 1;
+
+    margin-bottom: 12px;
+
+}
+
+.bakery-chapter {
+
+    margin: 12px 0;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    color: var(--bakery-wine);
+
+}
+
+.bakery-title {
+
+    margin: 10px 0;
+
+    font-size: clamp(30px, 5vw, 54px);
+
+    font-weight: normal;
+
+    color: var(--bakery-burgundy);
+
+    letter-spacing: 1px;
+
+}
+
+.bakery-subtitle {
+
+    font-size: 15px;
+
+    font-style: italic;
+
+    color: var(--bakery-wood);
+
+    margin: 10px 0 0;
+
+}
+
+
+/* ==========================================
+   INTERIOR DE LA PASTELERÍA
+========================================== */
+
+.bakery-scene {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 920px;
+
+    margin: 0 auto 30px;
+
+    border: 6px solid var(--bakery-chocolate);
+
+    outline: 2px solid var(--bakery-gold);
+
+    box-shadow: 0 8px 18px #49302b33;
+
+    overflow: hidden;
+
+    background: var(--bakery-rose);
+
+}
+
+.bakery-interior-canvas {
+
+    width: 100%;
+
+    height: auto;
+
+    aspect-ratio: 640 / 340;
+
+}
+
+
+/* ==========================================
+   CONEJITOS
+========================================== */
+
+.bakery-bunny {
+
+    position: absolute;
+
+    bottom: 9%;
+
+    width: 17%;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    user-select: none;
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+.bakery-bunny-rosie {
+
+    left: 33%;
+
+}
+
+.bakery-bunny-cherry {
+
+    right: 33%;
+
+}
+
+.bakery-bunny-portrait {
+
+    width: 100%;
+
+}
+
+.bakery-bunny-portrait canvas {
+
+    width: 100%;
+
+    height: auto;
+
+}
+
+.bakery-bunny-name {
+
+    display: inline-block;
+
+    max-width: 100%;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+    padding: 3px 10px;
+
+    margin-top: -8px;
+
+    background: var(--bakery-cream);
+
+    border: 1px solid var(--bakery-gold);
+
+    color: var(--bakery-burgundy);
+
+    font-size: clamp(9px, 1.4vw, 14px);
+
+    box-shadow: 0 2px 5px #261c2233;
+
+}
+
+
+/* ==========================================
+   CONTENIDO PRINCIPAL
+========================================== */
+
+.bakery-content {
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    padding: 20px 0;
+
+}
+
+.bakery-section-title {
+
+    margin: 0;
+
+    text-align: center;
+
+    color: var(--bakery-burgundy);
+
+    font-size: clamp(27px, 4vw, 40px);
+
+    font-weight: normal;
+
+}
+
+.bakery-section-title::before,
+.bakery-section-title::after {
+
+    content: " ✦ ";
+
+    font-size: 18px;
+
+    color: var(--bakery-gold);
+
+}
+
+.bakery-game-subtitle {
+
+    text-align: center;
+
+    font-style: italic;
+
+    color: var(--bakery-wood);
+
+    font-size: 14px;
+
+    margin: 12px 0 25px;
+
+}
+
+
+/* ==========================================
+   TARJETAS DE JUGADORES
+========================================== */
+
+.bakery-players {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin: 25px 0;
+
+}
+
+.bakery-player-card {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 18px;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            ellipse at top,
+            #fffaf0,
+            #f1e3ce
+        );
+
+    border: 3px double var(--bakery-gold);
+
+    box-shadow: 0 4px 10px #49302b18;
+
+    transition:
+
+        border-color .3s,
+
+        box-shadow .3s,
+
+        background .3s;
+
+}
+
+.bakery-player-card::before {
+
+    content: "❦";
+
+    position: absolute;
+
+    top: 8px;
+
+    left: 12px;
+
+    color: var(--bakery-gold);
+
+    font-size: 20px;
+
+}
+
+.bakery-player-card::after {
+
+    content: "❦";
+
+    position: absolute;
+
+    top: 8px;
+
+    right: 12px;
+
+    color: var(--bakery-gold);
+
+    font-size: 20px;
+
+}
+
+.bakery-player-card.team-rose {
+
+    background:
+
+        radial-gradient(
+            ellipse at top,
+            #fff4e9,
+            #efd2d5
+        );
+
+}
+
+.bakery-player-card.team-burgundy {
+
+    background:
+
+        radial-gradient(
+            ellipse at top,
+            #f8e5df,
+            #d7b0b9
+        );
+
+}
+
+.bakery-player-card.active {
+
+    border-color: var(--bakery-burgundy);
+
+    box-shadow:
+
+        0 0 0 2px var(--bakery-light-gold),
+
+        0 0 18px #c18d9a88;
+
+}
+
+.bakery-player-card.active::before,
+.bakery-player-card.active::after {
+
+    content: "♥";
+
+    color: var(--bakery-burgundy);
+
+    animation: bakery-heart-pulse 1.8s infinite;
+
+}
+
+.bakery-player-icon {
+
+    width: 76px;
+
+    margin: 0 auto;
+
+}
+
+.bakery-player-icon canvas {
+
+    width: 100%;
+
+    height: auto;
+
+}
+
+.bakery-player-name {
+
+    margin: 4px 0 6px;
+
+    font-size: 24px;
+
+    font-weight: normal;
+
+    color: var(--bakery-burgundy);
+
+    overflow-wrap: anywhere;
+
+}
+
+.bakery-team-name {
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+    font-style: italic;
+
+    color: var(--bakery-wood);
+
+    margin: 5px 0 12px;
+
+}
+
+.bakery-player-progress {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 8px;
+
+}
+
+.bakery-progress-heart {
+
+    font-size: 25px;
+
+    color: var(--bakery-wine);
+
+    transition: transform .3s;
+
+}
+
+.bakery-progress-heart.completed {
+
+    color: var(--bakery-burgundy);
+
+    text-shadow: 0 0 6px #c18d9a88;
+
+    animation: bakery-heart-pulse .7s ease;
+
+}
+
+.bakery-captures {
+
+    margin: 10px 0 0;
+
+    font-size: 12px;
+
+    color: var(--bakery-chocolate);
+
+}
+
+
+/* ==========================================
+   DISTRIBUCIÓN DEL JUEGO
+========================================== */
+
+.bakery-game-layout {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) 230px;
+
+    align-items: start;
+
+    gap: 24px;
+
+    margin: 25px 0;
+
+}
+
+
+/* ==========================================
+   TABLERO
+========================================== */
+
+.bakery-board-frame {
+
+    min-width: 0;
+
+    padding: 7px;
+
+    background: var(--bakery-chocolate);
+
+    border: 3px double var(--bakery-gold);
+
+    box-shadow: 0 7px 18px #49302b44;
+
+}
+
+.bakery-board {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 1;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+}
+
+.ludo-board-canvas {
+
+    width: 100%;
+
+    height: 100%;
+
+    image-rendering: pixelated;
+
+}
+
+.bakery-token-layer {
+
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+}
+
+
+/* ==========================================
+   FICHAS DE PASTELITOS
+========================================== */
+
+.bakery-token {
+
+    position: absolute;
+
+    display: block;
+
+    width: 8%;
+
+    aspect-ratio: 1;
+
+    padding: 0;
+
+    margin: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    transform: translate(-50%, -50%);
+
+    pointer-events: auto;
+
+    z-index: 2;
+
+    cursor: default;
+
+    opacity: 1;
+
+    transition:
+
+        left .14s linear,
+
+        top .14s linear,
+
+        filter .2s,
+
+        transform .2s;
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+.bakery-token canvas {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    pointer-events: none;
+
+    filter: drop-shadow(0 2px 1px #261c2255);
+
+}
+
+.bakery-token:disabled {
+
+    opacity: 1;
+
+    cursor: default;
+
+    pointer-events: none;
+
+}
+
+.bakery-token.at-home {
+
+    width: 10%;
+
+}
+
+.bakery-token-number {
+
+    position: absolute;
+
+    bottom: 2%;
+
+    right: 0;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 32%;
+
+    aspect-ratio: 1;
+
+    border: 1px solid var(--bakery-gold);
+
+    border-radius: 50%;
+
+    background: var(--bakery-ivory);
+
+    color: var(--bakery-burgundy);
+
+    font-size: clamp(7px, 1vw, 11px);
+
+    font-weight: bold;
+
+    pointer-events: none;
+
+}
+
+.bakery-token.team-burgundy .bakery-token-number {
+
+    background: var(--bakery-burgundy);
+
+    color: var(--bakery-cream);
+
+}
+
+
+/* ==========================================
+   FICHAS DISPONIBLES
+========================================== */
+
+.bakery-token.selectable {
+
+    cursor: pointer;
+
+    z-index: 10;
+
+    pointer-events: auto;
+
+    animation: bakery-token-glow 1.2s infinite;
+
+}
+
+.bakery-token.selectable::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 8%;
+
+    right: 8%;
+
+    bottom: 7%;
+
+    height: 23%;
+
+    border: 2px solid #fff1b8;
+
+    border-radius: 50%;
+
+    background: #e4cea055;
+
+    box-shadow:
+
+        0 0 7px #fff4cf,
+
+        0 0 14px #e4cea0;
+
+    z-index: -1;
+
+}
+
+.bakery-token.selectable:hover {
+
+    transform: translate(-50%, -55%) scale(1.15);
+
+    filter: brightness(1.15);
+
+    z-index: 20;
+
+}
+
+.bakery-token.selectable:focus-visible {
+
+    outline: 2px solid var(--bakery-burgundy);
+
+    outline-offset: 2px;
+
+}
+
+.bakery-token.moving {
+
+    z-index: 25;
+
+    filter: drop-shadow(0 3px 4px #49302b66);
+
+}
+
+.bakery-token.stacked {
+
+    width: 6%;
+
+}
+
+.bakery-token.finished {
+
+    width: 5%;
+
+    z-index: 3;
+
+}
+
+.bakery-token.finished .bakery-token-number {
+
+    display: none;
+
+}
+
+
+/* ==========================================
+   PANEL DEL DADO
+========================================== */
+
+.bakery-dice-panel {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 24px 15px;
+
+    text-align: center;
+
+    background:
+
+        repeating-linear-gradient(
+            90deg,
+            #f7e8d5 0,
+            #f7e8d5 12px,
+            #f1e3ce 12px,
+            #f1e3ce 24px
+        );
+
+    border: 4px double var(--bakery-gold);
+
+    box-shadow: 0 5px 15px #49302b22;
+
+}
+
+.bakery-dice-panel::before {
+
+    content: "❦";
+
+    display: block;
+
+    color: var(--bakery-gold);
+
+    font-size: 30px;
+
+    margin-bottom: 12px;
+
+}
+
+.bakery-turn-label {
+
+    margin: 0 0 8px;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--bakery-wine);
+
+}
+
+.bakery-turn-name {
+
+    margin: 5px 0 15px;
+
+    font-size: 28px;
+
+    font-weight: normal;
+
+    color: var(--bakery-burgundy);
+
+    overflow-wrap: anywhere;
+
+}
+
+.bakery-dice {
+
+    width: 115px;
+
+    max-width: 100%;
+
+    margin: 15px auto 20px;
+
+}
+
+.bakery-dice canvas {
+
+    width: 100%;
+
+    height: auto;
+
+    image-rendering: pixelated;
+
+}
+
+.bakery-dice.rolling {
+
+    animation: bakery-dice-shake .18s infinite;
+
+}
+
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.bakery-roll-button,
+.bakery-primary-button {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 13px 12px;
+
+    border: 3px double var(--bakery-light-gold);
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #81445a,
+            #591d35 65%,
+            #361421
+        );
+
+    color: var(--bakery-ivory);
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    box-shadow: 0 3px 6px #49302b33;
+
+    transition:
+
+        background .2s,
+
+        transform .2s,
+
+        box-shadow .2s;
+
+}
+
+.bakery-roll-button:hover:not(:disabled),
+.bakery-primary-button:hover {
+
+    background: var(--bakery-wine);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 10px #49302b44;
+
+}
+
+.bakery-roll-button:active:not(:disabled),
+.bakery-primary-button:active {
+
+    transform: translateY(1px);
+
+}
+
+.bakery-roll-button:disabled {
+
+    cursor: not-allowed;
+
+    background: #a58b85;
+
+    color: #fff4e5;
+
+    box-shadow: none;
+
+}
+
+.bakery-secondary-button {
+
+    padding: 10px 20px;
+
+    border: 1px solid var(--bakery-gold);
+
+    background: var(--bakery-ivory);
+
+    color: var(--bakery-burgundy);
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition:
+
+        background .2s,
+
+        transform .2s;
+
+}
+
+.bakery-secondary-button:hover {
+
+    background: var(--bakery-pink);
+
+    transform: translateY(-1px);
+
+}
+
+.vintage-bakery button:focus-visible {
+
+    outline: 2px solid var(--bakery-burgundy);
+
+    outline-offset: 4px;
+
+}
+
+
+/* ==========================================
+   MENSAJES DEL JUEGO
+========================================== */
+
+.bakery-game-message {
+
+    min-height: 65px;
+
+    margin: 20px 0 12px;
+
+    padding: 10px 6px;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    font-style: italic;
+
+    color: var(--bakery-chocolate);
+
+    overflow-wrap: anywhere;
+
+}
+
+.bakery-game-message[data-type="success"] {
+
+    color: #596447;
+
+}
+
+.bakery-game-message[data-type="capture"] {
+
+    color: var(--bakery-burgundy);
+
+    font-weight: bold;
+
+}
+
+.bakery-game-message[data-type="warning"] {
+
+    color: #985344;
+
+}
+
+
+/* ==========================================
+   ESTADÍSTICAS
+========================================== */
+
+.bakery-game-stats {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 8px;
+
+    border-top: 1px solid var(--bakery-gold);
+
+    padding-top: 14px;
+
+    color: var(--bakery-wood);
+
+    font-size: 12px;
+
+}
+
+.bakery-timer {
+
+    font-variant-numeric: tabular-nums;
+
+    letter-spacing: 1px;
+
+}
+
+.bakery-game-controls {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin: 25px 0;
+
+}
+
+
+/* ==========================================
+   LIBRITO DE REGLAS
+========================================== */
+
+.bakery-rules {
+
+    margin: 25px auto;
+
+    padding: 16px 20px;
+
+    background: #fff4e580;
+
+    border: 1px solid var(--bakery-gold);
+
+    color: var(--bakery-chocolate);
+
+}
+
+.bakery-rules summary {
+
+    cursor: pointer;
+
+    color: var(--bakery-burgundy);
+
+    font-size: 16px;
+
+    user-select: none;
+
+}
+
+.bakery-rules ul {
+
+    padding-left: 20px;
+
+    margin-bottom: 5px;
+
+}
+
+.bakery-rules li {
+
+    margin: 10px 0;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+}
+
+.bakery-rules li::marker {
+
+    color: var(--bakery-rose);
+
+}
+
+
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+
+.bakery-footer {
+
+    padding: 22px 10px 5px;
+
+    border-top: 1px solid var(--bakery-gold);
+
+    text-align: center;
+
+    font-size: 12px;
+
+    font-style: italic;
+
+    letter-spacing: 1px;
+
+    color: var(--bakery-wood);
+
+}
+
+
+/* ==========================================
+   CELEBRACIÓN DE VICTORIA
+========================================== */
+
+.bakery-celebration {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+
+    padding: 24px;
+
+    overflow-y: auto;
+
+    background: #361421bb;
+
+    backdrop-filter: blur(5px);
+
+}
+
+.bakery-victory-panel {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: min(450px, 100%);
+
+    margin: auto;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            ellipse at top,
+            #fffaf0,
+            #f1e3ce 70%,
+            #dfb4bb
+        );
+
+    border: 6px double var(--bakery-gold);
+
+    box-shadow:
+
+        0 0 0 5px #591d35,
+
+        0 0 45px #e4cea055;
+
+    animation: bakery-victory-appear .6s ease-out;
+
+}
+
+.bakery-victory-trophy {
+
+    width: 125px;
+
+    margin: 0 auto;
+
+    animation: bakery-trophy-float 2.8s infinite ease-in-out;
+
+}
+
+.bakery-victory-trophy canvas {
+
+    width: 100%;
+
+    height: auto;
+
+    filter: drop-shadow(0 0 12px #b49a6877);
+
+}
+
+.bakery-victory-title {
+
+    margin: 10px 0;
+
+    font-size: clamp(26px, 5vw, 36px);
+
+    font-weight: normal;
+
+    color: var(--bakery-burgundy);
+
+}
+
+.bakery-victory-winner {
+
+    margin: 15px 0;
+
+    font-size: 25px;
+
+    color: var(--bakery-wine);
+
+    overflow-wrap: anywhere;
+
+}
+
+.bakery-victory-message {
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    color: var(--bakery-wood);
+
+}
+
+.bakery-victory-stats {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+
+    margin: 25px 0;
+
+}
+
+.bakery-victory-stat {
+
+    padding: 12px 8px;
+
+    background: #fff4e599;
+
+    border: 1px solid var(--bakery-gold);
+
+}
+
+.bakery-victory-stat span {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 11px;
+
+    color: var(--bakery-wood);
+
+}
+
+.bakery-victory-stat strong {
+
+    font-size: 22px;
+
+    font-weight: normal;
+
+    color: var(--bakery-burgundy);
+
+}
+
+.bakery-victory-reward {
+
+    margin: 20px 0;
+
+    color: #826d44;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+}
+
+.bakery-victory-panel .bakery-primary-button {
+
+    margin-bottom: 12px;
+
+}
+
+.bakery-victory-panel .bakery-secondary-button {
+
+    width: 100%;
+
+}
+
+
+/* ==========================================
+   CORAZONES FLOTANTES
+========================================== */
+
+.bakery-floating-hearts {
+
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+}
+
+.bakery-floating-heart {
+
+    position: absolute;
+
+    bottom: -60px;
+
+    color: #dfb4bb;
+
+    opacity: 0;
+
+    animation: bakery-floating-heart 6s infinite linear;
+
+}
+
+.bakery-floating-heart:nth-child(3n) {
+
+    color: #e4cea0;
+
+}
+
+.bakery-floating-heart:nth-child(4n) {
+
+    color: #fff4e5;
+
+}
+
+
+/* ==========================================
+   ANIMACIONES
+========================================== */
+
+@keyframes bakery-heart-pulse {
+
+    0%, 100% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.15);
+
+    }
+
+}
+
+@keyframes bakery-token-glow {
+
+    0%, 100% {
+
+        filter: drop-shadow(0 0 2px #fff4cf);
+
+    }
+
+    50% {
+
+        filter: drop-shadow(0 0 7px #ffe5a6);
+
+    }
+
+}
+
+@keyframes bakery-dice-shake {
+
+    0%, 100% {
+
+        transform: rotate(-7deg);
+
+    }
+
+    50% {
+
+        transform: rotate(7deg) translateY(-3px);
+
+    }
+
+}
+
+@keyframes bakery-victory-appear {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px) scale(.95);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+@keyframes bakery-trophy-float {
+
+    0%, 100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-7px);
+
+    }
+
+}
+
+@keyframes bakery-floating-heart {
+
+    0% {
+
+        transform: translateY(0) rotate(0deg);
+
+        opacity: 0;
+
+    }
+
+    15% {
+
+        opacity: .9;
+
+    }
+
+    80% {
+
+        opacity: .7;
+
+    }
+
+    100% {
+
+        transform: translateY(-115vh) rotate(35deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* ==========================================
+   TABLETS
+========================================== */
+
+@media (max-width: 850px) {
+
+    .vintage-bakery {
+
+        padding: 16px;
+
+    }
+
+    .bakery-game-layout {
+
+        grid-template-columns: minmax(0, 1fr) 190px;
+
+        gap: 15px;
+
+    }
+
+    .bakery-dice-panel {
+
+        padding: 18px 10px;
+
+    }
+
+    .bakery-turn-name {
+
+        font-size: 23px;
+
+    }
+
+}
+
+
+/* ==========================================
+   CELULARES
+========================================== */
+
+@media (max-width: 650px) {
+
+    .vintage-bakery {
+
+        width: 97%;
+
+        padding: 12px;
+
+        margin: 15px auto;
+
+        border-width: 4px;
+
+    }
+
+    .bakery-header {
+
+        padding: 55px 5px 22px;
+
+    }
+
+    .bakery-back {
+
+        font-size: 11px;
+
+        padding: 7px 10px;
+
+    }
+
+    .bakery-chapter {
+
+        font-size: 8px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .bakery-subtitle {
+
+        font-size: 12px;
+
+    }
+
+    .bakery-scene {
+
+        border-width: 3px;
+
+        margin-bottom: 18px;
+
+    }
+
+    .bakery-bunny-name {
+
+        padding: 2px 5px;
+
+        margin-top: -5px;
+
+    }
+
+    .bakery-content {
+
+        padding: 12px 0;
+
+    }
+
+    .bakery-players {
+
+        gap: 10px;
+
+        margin: 15px 0;
+
+    }
+
+    .bakery-player-card {
+
+        padding: 12px 6px;
+
+    }
+
+    .bakery-player-icon {
+
+        width: 60px;
+
+    }
+
+    .bakery-player-name {
+
+        font-size: 19px;
+
+    }
+
+    .bakery-team-name {
+
+        font-size: 10px;
+
+        letter-spacing: 0;
+
+    }
+
+    .bakery-player-progress {
+
+        gap: 5px;
+
+    }
+
+    .bakery-progress-heart {
+
+        font-size: 20px;
+
+    }
+
+    .bakery-game-layout {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 15px;
+
+    }
+
+    .bakery-board-frame {
+
+        padding: 3px;
+
+    }
+
+    .bakery-dice-panel {
+
+        padding: 20px;
+
+    }
+
+    .bakery-dice {
+
+        width: 95px;
+
+        margin: 10px auto;
+
+    }
+
+    .bakery-game-message {
+
+        min-height: 35px;
+
+        margin: 10px 0;
+
+    }
+
+    .bakery-token-number {
+
+        font-size: 7px;
+
+    }
+
+    .bakery-victory-panel {
+
+        padding: 20px;
+
+    }
+
+    .bakery-celebration {
+
+        padding: 18px;
+
+    }
+
+    .bakery-rules {
+
+        padding: 12px;
+
+    }
+
+}
+
+
+/* ==========================================
+   PANTALLAS MUY PEQUEÑAS
+========================================== */
+
+@media (max-width: 360px) {
+
+    .vintage-bakery {
+
+        padding: 8px;
+
+    }
+
+    .bakery-player-name {
+
+        font-size: 16px;
+
+    }
+
+    .bakery-section-title {
+
+        font-size: 24px;
+
+    }
+
+    .bakery-player-progress {
+
+        gap: 3px;
+
+    }
+
+    .bakery-progress-heart {
+
+        font-size: 17px;
+
+    }
+
+}
+
+
+/* ==========================================
+   ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .vintage-bakery *,
+    .vintage-bakery *::before,
+    .vintage-bakery *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+    .bakery-floating-hearts {
+
+        display: none;
+
+    }
+
+    .bakery-token.selectable {
+
+        filter: drop-shadow(0 0 4px #ffe5a6);
+
+    }
+
+}.bakery-countdown{padding:10px;border:2px double #b49a68;background:#fff4e5;color:#591d35;font-weight:bold;font-size:14px;margin:8px 0}.bakery-countdown.urgent{background:#591d35;color:#fff4e5}.bakery-choices{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}.bakery-choice{background:#fff4e5;color:#591d35;border:2px solid #b49a68;padding:8px;cursor:pointer;font:inherit}

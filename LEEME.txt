@@ -1,0 +1,6 @@
+LA SALA DE JUEGOS ENCANTADA — versión 2
+Descomprime el ZIP completo y abre index.html con Live Server desde VS Code.
+Ludo: 20 segundos para lanzar y 20 segundos adicionales para elegir ficha. Si se agota el tiempo, pasa el turno. Las animaciones no consumen tiempo. Puedes elegir fichas por número debajo del dado.
+Jardín secreto: elige Colocar / mover y toca el escenario. Retirar elimina la decoración. Los tres tesoros se desbloquean completando las dificultades del Jardín de Mariposas. El progreso se guarda en el navegador.
+Boutique: selecciona conejito y categoría, luego toca una tarjeta para probar y guardar su apariencia.
+Modo local para dos personas; no incluye multijugador remoto. Se verificó sintaxis JavaScript y cambio de turno por tiempo agotado con una prueba del motor. La ejecución visual en Chromium está bloqueada por el entorno; no se ha verificado una partida completa.

@@ -1,0 +1,7 @@
+VERSIÓN 3 — PROTOTIPO MULTIJUGADOR
+1. Firebase > Realtime Database > Reglas: sustituir por el contenido de firebase-rules.json y publicar.
+2. Subir los archivos y la carpeta games al repositorio GitHub, con index.html en la raíz. No subir el ZIP como archivo único.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Abrir el enlace publicado en dos navegadores o dispositivos distintos. Crear sala, copiar código, unirse desde el segundo dispositivo. Entrar al pueblo. Los juegos online se abren desde los edificios y tienen interfaz propia simplificada. Volver al pueblo oculta el panel; cerrar partida la elimina para ambos.
+5. Para volver a una sala, introducir el mismo código con el mismo navegador. No borrar datos del navegador si se quiere conservar la identidad anónima.
+Limitaciones: no se ha probado la conexión real. Los juegos locales V2 se conservan. Online: rompecabezas de 16 piezas, memoria de 12 cartas, Ludo con 20 segundos, decoración básica por partida (se pierde al cerrarla), chat. No hay recompensas online persistentes ni validación antitrampas de cada jugada en servidor. Las salas no se eliminan automáticamente. No compartir el código públicamente. Los miembros de una sala pueden modificar su estado de juego. La conexión requiere Internet. No publicar claves privadas de cuentas de servicio.

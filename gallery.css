@@ -1,0 +1,1827 @@
+/* ==========================================
+   THE ENCHANTED PLAYROOM
+   THE ROYAL GALLERY
+   VINTAGE COTTAGECORE STYLE
+========================================== */
+
+.royal-gallery {
+
+    --rg-burgundy: #591d35;
+    --rg-dark: #361421;
+    --rg-wine: #81445a;
+    --rg-chocolate: #49302b;
+    --rg-wood: #88634f;
+    --rg-rose: #c18d9a;
+    --rg-pink: #dfb4bb;
+    --rg-cream: #f1e3ce;
+    --rg-ivory: #fff4e5;
+    --rg-beige: #d9c5ab;
+    --rg-olive: #788064;
+    --rg-gold: #b49a68;
+    --rg-light-gold: #e4cea0;
+
+    position: relative;
+
+    width: min(1120px, 96%);
+
+    margin: 30px auto;
+
+    color: var(--rg-chocolate);
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    background: var(--rg-cream);
+
+    border: 8px solid var(--rg-chocolate);
+
+    outline: 2px solid var(--rg-gold);
+
+    box-shadow:
+        0 0 0 5px var(--rg-dark),
+        0 20px 50px #261c2266;
+
+}
+
+.royal-gallery *,
+.royal-gallery *::before,
+.royal-gallery *::after {
+
+    box-sizing: border-box;
+
+}
+
+.royal-gallery button {
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+}
+
+.royal-gallery button:focus-visible {
+
+    outline: 3px solid var(--rg-wine);
+
+    outline-offset: 4px;
+
+}
+
+.royal-gallery canvas {
+
+    image-rendering: pixelated;
+
+    display: block;
+
+}
+
+.royal-gallery [hidden] {
+
+    display: none !important;
+
+}
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+.gallery-header {
+
+    position: relative;
+
+    text-align: center;
+
+    padding: 40px 25px 28px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #fff4e5,
+            #ead6bd
+        );
+
+    border-bottom: 4px double var(--rg-gold);
+
+}
+
+.gallery-back {
+
+    display: block;
+
+    margin: 0 auto 20px;
+
+    padding: 9px 16px;
+
+    background: transparent;
+
+    color: var(--rg-burgundy);
+
+    border: 1px solid var(--rg-gold);
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+    transition: .2s;
+
+}
+
+.gallery-back:hover {
+
+    background: var(--rg-burgundy);
+
+    color: var(--rg-ivory);
+
+}
+
+.gallery-ornament {
+
+    font-size: 32px;
+
+    color: var(--rg-gold);
+
+    margin-bottom: 10px;
+
+}
+
+.gallery-chapter {
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    color: var(--rg-wood);
+
+    margin: 0 0 12px;
+
+}
+
+.gallery-title {
+
+    font-size: clamp(32px, 6vw, 58px);
+
+    font-weight: normal;
+
+    color: var(--rg-burgundy);
+
+    margin: 0;
+
+    line-height: 1.2;
+
+    text-shadow: 1px 2px #b49a6826;
+
+}
+
+.gallery-subtitle {
+
+    margin: 14px 0 0;
+
+    color: var(--rg-wood);
+
+    font-style: italic;
+
+    font-size: 15px;
+
+}
+
+/* ==========================================
+   INTERIOR PIXEL ART
+========================================== */
+
+.gallery-scene {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 2 / 1;
+
+    overflow: hidden;
+
+    border-bottom: 6px double var(--rg-gold);
+
+    background: var(--rg-rose);
+
+}
+
+.gallery-interior-canvas {
+
+    width: 100%;
+
+    height: 100%;
+
+    image-rendering: pixelated;
+
+}
+
+/* ==========================================
+   CONEJITOS
+========================================== */
+
+.gallery-bunny {
+
+    position: absolute;
+
+    bottom: 8%;
+
+    width: 17%;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    z-index: 2;
+
+    transition: transform .2s;
+
+}
+
+.gallery-bunny:hover {
+
+    transform: translateY(-4px);
+
+}
+
+.gallery-bunny-rosie {
+
+    left: 29%;
+
+}
+
+.gallery-bunny-cherry {
+
+    right: 29%;
+
+}
+
+.gallery-bunny-portrait {
+
+    width: 100%;
+
+}
+
+.gallery-bunny-portrait canvas {
+
+    width: 100%;
+
+    height: auto;
+
+    image-rendering: pixelated;
+
+}
+
+.gallery-bunny-name {
+
+    display: inline-block;
+
+    padding: 4px 12px;
+
+    color: var(--rg-ivory);
+
+    background: var(--rg-burgundy);
+
+    border: 1px solid var(--rg-gold);
+
+    font-size: clamp(8px, 1.4vw, 12px);
+
+    letter-spacing: 1px;
+
+    max-width: 100%;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+}
+
+/* ==========================================
+   CONTENIDO PRINCIPAL
+========================================== */
+
+.gallery-content {
+
+    padding: 38px 35px;
+
+    background:
+
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 4px,
+            #88634f03 4px,
+            #88634f03 5px
+        ),
+
+        radial-gradient(
+            ellipse at center,
+            #fff4e5,
+            #ead6bd
+        );
+
+}
+
+.gallery-section-title {
+
+    position: relative;
+
+    text-align: center;
+
+    font-size: clamp(22px, 4vw, 30px);
+
+    font-weight: normal;
+
+    color: var(--rg-burgundy);
+
+    margin: 0 0 28px;
+
+}
+
+.gallery-section-title::before,
+.gallery-section-title::after {
+
+    content: "✦";
+
+    display: inline-block;
+
+    color: var(--rg-gold);
+
+    font-size: 15px;
+
+    margin: 0 14px;
+
+    vertical-align: middle;
+
+}
+
+/* ==========================================
+   COLECCIÓN DE CUADROS
+========================================== */
+
+.gallery-artworks {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+.gallery-artwork-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    min-width: 0;
+
+    padding: 16px;
+
+    color: var(--rg-chocolate);
+
+    background: var(--rg-ivory);
+
+    border: 3px double var(--rg-gold);
+
+    box-shadow: 0 5px 12px #49302b15;
+
+    transition:
+        transform .2s,
+        background .2s,
+        box-shadow .2s;
+
+}
+
+.gallery-artwork-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 18px #49302b26;
+
+}
+
+.gallery-artwork-card.selected {
+
+    background: #f3dce0;
+
+    border-color: var(--rg-burgundy);
+
+    box-shadow:
+        0 0 0 2px var(--rg-gold),
+        0 8px 18px #591d3526;
+
+}
+
+.gallery-artwork-card.selected::after {
+
+    content: "♡";
+
+    position: absolute;
+
+    top: -12px;
+
+    right: -10px;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 30px;
+
+    height: 30px;
+
+    background: var(--rg-burgundy);
+
+    color: var(--rg-ivory);
+
+    border: 2px solid var(--rg-gold);
+
+    border-radius: 50%;
+
+    font-size: 20px;
+
+}
+
+/* ==========================================
+   MARCOS VINTAGE
+========================================== */
+
+.gallery-artwork-frame {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 1;
+
+    padding: 7px;
+
+    background: var(--rg-gold);
+
+    border: 4px ridge #b49a68;
+
+    box-shadow:
+        inset 0 0 0 2px var(--rg-light-gold),
+        2px 4px 0 #49302b26;
+
+    margin-bottom: 18px;
+
+}
+
+.gallery-artwork-frame canvas {
+
+    width: 100%;
+
+    height: 100%;
+
+    border: 2px solid var(--rg-chocolate);
+
+}
+
+.gallery-artwork-name {
+
+    display: block;
+
+    font-size: 19px;
+
+    font-weight: normal;
+
+    color: var(--rg-burgundy);
+
+    margin-bottom: 9px;
+
+}
+
+.gallery-artwork-description {
+
+    display: block;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    font-style: italic;
+
+    color: var(--rg-wood);
+
+    margin-bottom: 16px;
+
+}
+
+.gallery-artwork-badge {
+
+    display: inline-block;
+
+    margin-top: auto;
+
+    padding: 5px 12px;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    color: var(--rg-burgundy);
+
+    background: #ead6bd;
+
+    border: 1px solid var(--rg-gold);
+
+}
+
+/* ==========================================
+   DIFICULTADES
+========================================== */
+
+.gallery-difficulty {
+
+    margin-top: 45px;
+
+    padding-top: 30px;
+
+    border-top: 3px double var(--rg-gold);
+
+}
+
+.gallery-difficulty-options {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+
+}
+
+.gallery-difficulty-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 22px 12px;
+
+    background: var(--rg-ivory);
+
+    color: var(--rg-chocolate);
+
+    border: 2px solid var(--rg-gold);
+
+    transition: .2s;
+
+}
+
+.gallery-difficulty-card:hover {
+
+    background: #f3dce0;
+
+    transform: translateY(-3px);
+
+}
+
+.gallery-difficulty-card.selected {
+
+    color: var(--rg-ivory);
+
+    background: var(--rg-burgundy);
+
+    border: 3px double var(--rg-light-gold);
+
+}
+
+.difficulty-hearts {
+
+    font-size: 23px;
+
+    letter-spacing: 3px;
+
+    color: var(--rg-rose);
+
+}
+
+.gallery-difficulty-card.selected .difficulty-hearts {
+
+    color: var(--rg-light-gold);
+
+}
+
+.difficulty-name {
+
+    font-size: 16px;
+
+    font-weight: normal;
+
+}
+
+.difficulty-pieces {
+
+    font-size: 12px;
+
+    opacity: .85;
+
+    letter-spacing: 1px;
+
+}
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.gallery-primary-button {
+
+    display: block;
+
+    width: fit-content;
+
+    max-width: 100%;
+
+    margin: 32px auto 0;
+
+    padding: 15px 30px;
+
+    color: var(--rg-ivory);
+
+    background: var(--rg-burgundy);
+
+    border: 4px double var(--rg-gold);
+
+    font-size: 16px;
+
+    letter-spacing: 1px;
+
+    box-shadow: 0 5px 0 var(--rg-dark);
+
+    transition: .2s;
+
+}
+
+.gallery-primary-button:hover {
+
+    background: var(--rg-wine);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 0 var(--rg-dark);
+
+}
+
+.gallery-primary-button:active {
+
+    transform: translateY(3px);
+
+    box-shadow: 0 2px 0 var(--rg-dark);
+
+}
+
+.gallery-secondary-button {
+
+    padding: 9px 16px;
+
+    color: var(--rg-burgundy);
+
+    background: var(--rg-ivory);
+
+    border: 2px solid var(--rg-gold);
+
+    font-size: 12px;
+
+    transition: .2s;
+
+}
+
+.gallery-secondary-button:hover {
+
+    background: var(--rg-pink);
+
+}
+
+/* ==========================================
+   CONTROLES DEL JUEGO
+========================================== */
+
+.gallery-game-controls {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+}
+
+/* ==========================================
+   ESTADÍSTICAS
+========================================== */
+
+.gallery-stats {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+
+}
+
+.gallery-stat {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 15px 8px;
+
+    background: var(--rg-ivory);
+
+    border: 3px double var(--rg-gold);
+
+}
+
+.gallery-stat-label {
+
+    color: var(--rg-wood);
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+}
+
+.gallery-stat-value {
+
+    font-size: 24px;
+
+    color: var(--rg-burgundy);
+
+    font-weight: normal;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+/* ==========================================
+   BARRA DE PROGRESO
+========================================== */
+
+.gallery-progress-track {
+
+    height: 15px;
+
+    background: var(--rg-beige);
+
+    border: 2px solid var(--rg-gold);
+
+    overflow: hidden;
+
+    margin-bottom: 30px;
+
+}
+
+.gallery-progress-bar {
+
+    height: 100%;
+
+    width: 0;
+
+    background:
+
+        repeating-linear-gradient(
+            45deg,
+            #591d35,
+            #591d35 10px,
+            #81445a 10px,
+            #81445a 20px
+        );
+
+    transition: width .35s ease;
+
+}
+
+/* ==========================================
+   VISTA PREVIA
+========================================== */
+
+.gallery-preview {
+
+    width: min(250px, 90%);
+
+    padding: 8px;
+
+    margin: 0 auto 30px;
+
+    background: var(--rg-gold);
+
+    border: 5px ridge var(--rg-light-gold);
+
+    box-shadow: 0 6px 15px #49302b33;
+
+}
+
+.gallery-preview canvas {
+
+    width: 100%;
+
+    height: auto;
+
+    border: 2px solid var(--rg-chocolate);
+
+}
+
+/* ==========================================
+   DISTRIBUCIÓN DEL ROMPECABEZAS
+========================================== */
+
+.gallery-puzzle-layout {
+
+    display: grid;
+
+    grid-template-columns:
+
+        minmax(0, 1.2fr)
+
+        minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 25px;
+
+}
+
+.gallery-board-section,
+.gallery-tray-section {
+
+    min-width: 0;
+
+    padding: 18px;
+
+    background: #fff4e580;
+
+    border: 3px double var(--rg-gold);
+
+}
+
+.gallery-small-title {
+
+    text-align: center;
+
+    color: var(--rg-burgundy);
+
+    font-weight: normal;
+
+    font-size: 19px;
+
+    margin: 0 0 15px;
+
+}
+
+.gallery-instructions {
+
+    text-align: center;
+
+    color: var(--rg-wood);
+
+    font-size: 12px;
+
+    font-style: italic;
+
+    line-height: 1.6;
+
+    margin: 0 0 15px;
+
+}
+
+/* ==========================================
+   TABLERO
+========================================== */
+
+.gallery-puzzle-board {
+
+    width: 100%;
+
+    aspect-ratio: 1;
+
+    gap: 0;
+
+    padding: 0;
+
+    background: var(--rg-chocolate);
+
+    border: 7px ridge var(--rg-gold);
+
+    box-shadow:
+
+        0 5px 0 #69483c,
+
+        0 10px 18px #49302b33;
+
+    overflow: hidden;
+
+    user-select: none;
+
+}
+
+.puzzle-slot {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    min-height: 0;
+
+    padding: 0;
+
+    margin: 0;
+
+    border: 1px solid #b49a6870;
+
+    border-radius: 0;
+
+    background: #e5d3b9;
+
+    overflow: hidden;
+
+    transition: background .15s;
+
+}
+
+.puzzle-slot:nth-child(even) {
+
+    background: #ead9c3;
+
+}
+
+.puzzle-slot:not(.filled):hover {
+
+    background: #dfb4bb;
+
+}
+
+.puzzle-slot.hover {
+
+    background: var(--rg-pink);
+
+    box-shadow: inset 0 0 0 2px var(--rg-burgundy);
+
+}
+
+.puzzle-slot.filled {
+
+    border: 0;
+
+    cursor: default;
+
+    opacity: 1;
+
+    background: transparent;
+
+}
+
+.puzzle-slot canvas {
+
+    width: 100%;
+
+    height: 100%;
+
+    pointer-events: none;
+
+    image-rendering: pixelated;
+
+}
+
+/* ==========================================
+   BANDEJA DE PIEZAS
+========================================== */
+
+.gallery-puzzle-tray {
+
+    display: grid;
+
+    grid-template-columns:
+
+        repeat(auto-fill, minmax(65px, 1fr));
+
+    align-content: start;
+
+    gap: 9px;
+
+    min-height: 150px;
+
+    max-height: 480px;
+
+    padding: 12px;
+
+    overflow-y: auto;
+
+    background:
+
+        repeating-linear-gradient(
+            90deg,
+            #e3cbb1,
+            #e3cbb1 30px,
+            #dcc2a5 30px,
+            #dcc2a5 31px
+        );
+
+    border: 4px ridge var(--rg-wood);
+
+    scrollbar-width: thin;
+
+    scrollbar-color:
+
+        var(--rg-rose)
+
+        var(--rg-beige);
+
+}
+
+/* ==========================================
+   PIEZAS INDIVIDUALES
+========================================== */
+
+.puzzle-piece {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    aspect-ratio: 1;
+
+    padding: 0;
+
+    margin: 0;
+
+    border: 2px solid var(--rg-gold);
+
+    border-radius: 0;
+
+    background: var(--rg-cream);
+
+    box-shadow: 2px 3px 0 #49302b33;
+
+    cursor: grab !important;
+
+    touch-action: none;
+
+    user-select: none;
+
+    transition:
+
+        transform .15s,
+
+        box-shadow .15s;
+
+}
+
+.puzzle-piece:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 2px 6px 0 #49302b33;
+
+    z-index: 2;
+
+}
+
+.puzzle-piece:active {
+
+    cursor: grabbing !important;
+
+}
+
+.puzzle-piece.selected {
+
+    outline: 3px solid var(--rg-burgundy);
+
+    outline-offset: 2px;
+
+    box-shadow: 0 0 0 5px var(--rg-pink);
+
+    z-index: 3;
+
+}
+
+.puzzle-piece canvas {
+
+    width: 100%;
+
+    height: 100%;
+
+    image-rendering: pixelated;
+
+    pointer-events: none;
+
+}
+
+/* ==========================================
+   PIEZA ARRASTRADA
+========================================== */
+
+.puzzle-drag-ghost {
+
+    overflow: hidden;
+
+    border: 2px solid #b49a68;
+
+    box-shadow: 0 8px 18px #261c2255;
+
+    image-rendering: pixelated;
+
+}
+
+.puzzle-drag-ghost canvas {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    image-rendering: pixelated;
+
+    pointer-events: none;
+
+}
+
+/* ==========================================
+   POSICIÓN INCORRECTA
+========================================== */
+
+.puzzle-slot.incorrect {
+
+    background: #c98a91;
+
+    animation: gallery-shake .4s ease;
+
+}
+
+@keyframes gallery-shake {
+
+    0%, 100% {
+
+        transform: translateX(0);
+
+    }
+
+    25% {
+
+        transform: translateX(-3px);
+
+    }
+
+    50% {
+
+        transform: translateX(3px);
+
+    }
+
+    75% {
+
+        transform: translateX(-2px);
+
+    }
+
+}
+
+/* ==========================================
+   CUADRO COMPLETADO
+========================================== */
+
+.gallery-puzzle-board.completed {
+
+    border-color: var(--rg-light-gold);
+
+    animation: gallery-masterpiece 2s ease;
+
+}
+
+@keyframes gallery-masterpiece {
+
+    0%, 100% {
+
+        box-shadow:
+
+            0 5px 0 #69483c,
+
+            0 10px 18px #49302b33;
+
+    }
+
+    50% {
+
+        box-shadow:
+
+            0 0 0 5px #e4cea0,
+
+            0 0 35px #b49a68;
+
+    }
+
+}
+
+/* ==========================================
+   CELEBRACIÓN
+========================================== */
+
+.gallery-celebration {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    background: #261c22c9;
+
+    backdrop-filter: blur(4px);
+
+    z-index: 10000;
+
+    overflow-y: auto;
+
+    animation: gallery-fade-in .4s ease;
+
+}
+
+.gallery-celebration-panel {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: min(480px, 100%);
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 28px;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            ellipse at center,
+            #fff4e5,
+            #ead6bd
+        );
+
+    border: 7px double var(--rg-gold);
+
+    outline: 5px solid var(--rg-burgundy);
+
+    box-shadow: 0 15px 60px #261c2280;
+
+    animation: gallery-victory-enter .6s ease;
+
+}
+
+.gallery-victory-symbol {
+
+    color: var(--rg-burgundy);
+
+    font-size: 45px;
+
+    line-height: 1;
+
+    animation: gallery-heartbeat 1.5s infinite;
+
+}
+
+.gallery-victory-title {
+
+    font-size: 29px;
+
+    font-weight: normal;
+
+    color: var(--rg-burgundy);
+
+    margin: 15px 0;
+
+}
+
+.gallery-victory-message {
+
+    font-size: 14px;
+
+    font-style: italic;
+
+    color: var(--rg-wood);
+
+    line-height: 1.6;
+
+}
+
+.gallery-victory-artwork {
+
+    width: min(210px, 85%);
+
+    margin: 20px auto;
+
+    padding: 7px;
+
+    background: var(--rg-gold);
+
+    border: 5px ridge var(--rg-light-gold);
+
+    box-shadow: 0 5px 15px #49302b33;
+
+}
+
+.gallery-victory-artwork canvas {
+
+    width: 100%;
+
+    height: auto;
+
+    border: 2px solid var(--rg-chocolate);
+
+}
+
+.gallery-victory-artwork-name {
+
+    font-size: 21px;
+
+    font-weight: normal;
+
+    color: var(--rg-burgundy);
+
+}
+
+.gallery-victory-result {
+
+    font-size: 15px;
+
+    color: var(--rg-wood);
+
+}
+
+.gallery-victory-unlock {
+
+    padding: 10px;
+
+    color: var(--rg-burgundy);
+
+    background: #dfb4bb60;
+
+    border: 1px solid var(--rg-gold);
+
+    font-size: 13px;
+
+}
+
+.gallery-celebration-panel .gallery-primary-button {
+
+    margin: 20px auto 15px;
+
+}
+
+/* ==========================================
+   CORAZONES FLOTANTES
+========================================== */
+
+.gallery-floating-hearts {
+
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+}
+
+.gallery-floating-heart {
+
+    position: absolute;
+
+    bottom: -40px;
+
+    color: var(--rg-pink);
+
+    opacity: 0;
+
+    animation:
+
+        gallery-floating-heart 6s linear infinite;
+
+}
+
+.gallery-floating-heart:nth-child(3n) {
+
+    color: var(--rg-light-gold);
+
+}
+
+.gallery-floating-heart:nth-child(4n) {
+
+    color: var(--rg-rose);
+
+}
+
+@keyframes gallery-floating-heart {
+
+    0% {
+
+        transform:
+
+            translateY(0)
+
+            rotate(-15deg);
+
+        opacity: 0;
+
+    }
+
+    15% {
+
+        opacity: .9;
+
+    }
+
+    85% {
+
+        opacity: .8;
+
+    }
+
+    100% {
+
+        transform:
+
+            translateY(-115vh)
+
+            rotate(25deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+@keyframes gallery-heartbeat {
+
+    0%, 100% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.15);
+
+    }
+
+}
+
+@keyframes gallery-fade-in {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+@keyframes gallery-victory-enter {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(25px) scale(.95);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+
+.gallery-footer {
+
+    padding: 22px 15px;
+
+    text-align: center;
+
+    color: var(--rg-light-gold);
+
+    background: var(--rg-burgundy);
+
+    border-top: 4px double var(--rg-gold);
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    font-style: italic;
+
+}
+
+/* ==========================================
+   TABLETS
+========================================== */
+
+@media (max-width: 850px) {
+
+    .gallery-content {
+
+        padding: 28px 20px;
+
+    }
+
+    .gallery-artworks {
+
+        gap: 14px;
+
+    }
+
+    .gallery-artwork-card {
+
+        padding: 10px;
+
+    }
+
+    .gallery-artwork-name {
+
+        font-size: 16px;
+
+    }
+
+    .gallery-puzzle-layout {
+
+        gap: 15px;
+
+    }
+
+    .gallery-board-section,
+    .gallery-tray-section {
+
+        padding: 12px;
+
+    }
+
+    .gallery-puzzle-tray {
+
+        grid-template-columns:
+
+            repeat(auto-fill, minmax(52px, 1fr));
+
+    }
+
+}
+
+/* ==========================================
+   CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+
+    .royal-gallery {
+
+        width: 96%;
+
+        margin: 15px auto;
+
+        border-width: 4px;
+
+    }
+
+    .gallery-header {
+
+        padding: 22px 12px;
+
+    }
+
+    .gallery-chapter {
+
+        letter-spacing: 2px;
+
+        font-size: 9px;
+
+    }
+
+    .gallery-subtitle {
+
+        font-size: 12px;
+
+    }
+
+    .gallery-content {
+
+        padding: 25px 12px;
+
+    }
+
+    .gallery-artworks {
+
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+
+    }
+
+    .gallery-artwork-card {
+
+        width: min(290px, 100%);
+
+        margin: auto;
+
+        padding: 15px;
+
+    }
+
+    .gallery-difficulty-options {
+
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+
+    }
+
+    .gallery-difficulty-card {
+
+        padding: 15px;
+
+    }
+
+    .gallery-stats {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+
+    }
+
+    .gallery-stat-value {
+
+        font-size: 21px;
+
+    }
+
+    .gallery-puzzle-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .gallery-puzzle-tray {
+
+        grid-template-columns:
+
+            repeat(auto-fill, minmax(48px, 1fr));
+
+        max-height: 250px;
+
+        gap: 8px;
+
+    }
+
+    .gallery-puzzle-board {
+
+        border-width: 5px;
+
+    }
+
+    .gallery-section-title::before,
+    .gallery-section-title::after {
+
+        margin: 0 6px;
+
+        font-size: 11px;
+
+    }
+
+    .gallery-primary-button {
+
+        font-size: 14px;
+
+        padding: 13px 20px;
+
+    }
+
+    .gallery-bunny {
+
+        width: 19%;
+
+        bottom: 5%;
+
+    }
+
+    .gallery-bunny-rosie {
+
+        left: 27%;
+
+    }
+
+    .gallery-bunny-cherry {
+
+        right: 27%;
+
+    }
+
+    .gallery-bunny-name {
+
+        padding: 2px 5px;
+
+    }
+
+    .gallery-celebration-panel {
+
+        padding: 18px;
+
+    }
+
+    .gallery-victory-title {
+
+        font-size: 23px;
+
+    }
+
+    .gallery-footer {
+
+        font-size: 10px;
+
+        letter-spacing: 1px;
+
+    }
+
+}
+
+/* ==========================================
+   ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .royal-gallery *,
+    .royal-gallery *::before,
+    .royal-gallery *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+    .gallery-floating-hearts {
+
+        display: none;
+
+    }
+
+}

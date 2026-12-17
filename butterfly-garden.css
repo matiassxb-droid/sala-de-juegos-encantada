@@ -1,0 +1,2220 @@
+/* ==========================================
+   THE ENCHANTED PLAYROOM
+   BUTTERFLY GARDEN
+   VINTAGE BOTANICAL STYLE
+========================================== */
+
+.butterfly-garden {
+
+    --bg-cream: #f1e3ce;
+    --bg-ivory: #fff4e5;
+    --bg-beige: #d9c5ab;
+
+    --bg-gold: #b49a68;
+    --bg-light-gold: #e4cea0;
+    --bg-dark-gold: #826b43;
+
+    --bg-rose: #c18d9a;
+    --bg-pink: #dfb4bb;
+    --bg-light-pink: #efd2d5;
+
+    --bg-burgundy: #591d35;
+    --bg-wine: #81445a;
+    --bg-dark-wine: #361421;
+
+    --bg-chocolate: #49302b;
+    --bg-wood: #88634f;
+
+    --bg-olive: #788064;
+    --bg-dark-olive: #505a43;
+
+    position: relative;
+
+    width: min(1120px, 96%);
+
+    margin: 30px auto;
+
+    background: var(--bg-cream);
+
+    color: var(--bg-chocolate);
+
+    border: 8px solid var(--bg-chocolate);
+
+    outline: 2px solid var(--bg-gold);
+
+    box-shadow:
+        0 0 0 5px var(--bg-dark-wine),
+        0 15px 45px #261c2255;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    box-sizing: border-box;
+
+}
+
+.butterfly-garden *,
+.butterfly-garden *::before,
+.butterfly-garden *::after {
+
+    box-sizing: border-box;
+
+}
+
+.butterfly-garden button {
+
+    font-family: inherit;
+
+}
+
+.butterfly-garden canvas {
+
+    display: block;
+
+    image-rendering: pixelated;
+
+}
+
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+.bg-header {
+
+    position: relative;
+
+    padding: 35px 20px 28px;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            ellipse at center,
+            #fff4e5,
+            #e9d8bb
+        );
+
+}
+
+.bg-back {
+
+    position: absolute;
+
+    top: 18px;
+    left: 18px;
+
+    padding: 9px 15px;
+
+    border: 3px double var(--bg-gold);
+
+    background: var(--bg-burgundy);
+
+    color: var(--bg-ivory);
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: background .2s;
+
+}
+
+.bg-back:hover {
+
+    background: var(--bg-wine);
+
+}
+
+.bg-ornament {
+
+    color: var(--bg-gold);
+
+    font-size: 30px;
+
+    line-height: 1.3;
+
+}
+
+.bg-chapter {
+
+    display: block;
+
+    margin: 8px 0;
+
+    color: var(--bg-wine);
+
+    font-size: 10px;
+
+    letter-spacing: 5px;
+
+}
+
+.bg-title {
+
+    margin: 12px 0;
+
+    font-size: clamp(32px, 5vw, 58px);
+
+    font-weight: normal;
+
+    color: var(--bg-burgundy);
+
+}
+
+.bg-subtitle {
+
+    margin: 12px 0 0;
+
+    font-size: 15px;
+
+    font-style: italic;
+
+    color: var(--bg-wood);
+
+}
+
+
+/* ==========================================
+   ESCENARIO DEL JARDÍN
+========================================== */
+
+.bg-scene {
+
+    position: relative;
+
+    margin: 0 24px;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    border: 7px solid var(--bg-chocolate);
+
+    outline: 2px solid var(--bg-gold);
+
+    background: #919b73;
+
+    box-shadow: 0 5px 12px #49302b33;
+
+}
+
+.bg-scene-canvas {
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+
+/* ==========================================
+   CONEJITOS
+========================================== */
+
+.bg-bunny {
+
+    position: absolute;
+
+    bottom: 5%;
+
+    width: 16%;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: filter .2s;
+
+}
+
+.bg-bunny:hover {
+
+    filter: brightness(1.06);
+
+}
+
+.bg-bunny-rosie {
+
+    left: 29%;
+
+}
+
+.bg-bunny-cherry {
+
+    right: 29%;
+
+}
+
+.bg-bunny-portrait {
+
+    width: 100%;
+
+}
+
+.bg-bunny-portrait canvas {
+
+    width: 100%;
+
+    height: auto;
+
+}
+
+.bg-bunny-name {
+
+    display: inline-block;
+
+    position: relative;
+
+    margin-top: -5px;
+
+    padding: 4px 12px;
+
+    max-width: 100%;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+    background: var(--bg-ivory);
+
+    color: var(--bg-burgundy);
+
+    border: 1px solid var(--bg-gold);
+
+    font-size: clamp(8px, 1.4vw, 13px);
+
+    box-shadow: 2px 2px 0 #49302b44;
+
+}
+
+
+/* ==========================================
+   CONTENIDO PRINCIPAL
+========================================== */
+
+.bg-content {
+
+    padding: 35px 30px;
+
+    background:
+
+        radial-gradient(
+            ellipse at top,
+            #fff4e5,
+            #f1e3ce 65%,
+            #e9d8bb
+        );
+
+}
+
+.bg-selection,
+.bg-game {
+
+    text-align: center;
+
+}
+
+.bg-section-ornament {
+
+    margin-bottom: 10px;
+
+    font-size: 30px;
+
+    color: var(--bg-gold);
+
+}
+
+.bg-section-title {
+
+    margin: 12px 0;
+
+    color: var(--bg-burgundy);
+
+    font-size: clamp(25px, 4vw, 38px);
+
+    font-weight: normal;
+
+}
+
+.bg-description {
+
+    margin: 12px auto 25px;
+
+    font-size: 15px;
+
+    font-style: italic;
+
+    line-height: 1.7;
+
+    color: var(--bg-wood);
+
+}
+
+.bg-small-title {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin: 35px 0 20px;
+
+    color: var(--bg-burgundy);
+
+    font-size: 20px;
+
+    font-weight: normal;
+
+}
+
+.bg-small-title::before,
+.bg-small-title::after {
+
+    content: "";
+
+    width: 45px;
+
+    height: 1px;
+
+    background: var(--bg-gold);
+
+}
+
+
+/* ==========================================
+   COLECCIÓN BOTÁNICA DE PRESENTACIÓN
+========================================== */
+
+.bg-collection-preview {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 25px 15px 35px;
+
+}
+
+.bg-preview-card {
+
+    width: min(17%, 115px);
+
+    flex-shrink: 0;
+
+    border: 2px solid var(--bg-dark-gold);
+
+    box-shadow: 3px 7px 12px #49302b33;
+
+    transition:
+        transform .3s,
+        box-shadow .3s;
+
+}
+
+.bg-preview-card canvas {
+
+    width: 100%;
+
+    height: auto;
+
+}
+
+.bg-preview-card:nth-child(1) {
+
+    transform: translateY(14px) rotate(-12deg);
+
+}
+
+.bg-preview-card:nth-child(2) {
+
+    transform: translateY(4px) rotate(-6deg);
+
+}
+
+.bg-preview-card:nth-child(3) {
+
+    transform: translateY(-5px);
+
+}
+
+.bg-preview-card:nth-child(4) {
+
+    transform: translateY(4px) rotate(6deg);
+
+}
+
+.bg-preview-card:nth-child(5) {
+
+    transform: translateY(14px) rotate(12deg);
+
+}
+
+.bg-preview-card:hover {
+
+    position: relative;
+
+    z-index: 2;
+
+    transform: translateY(-12px) rotate(0);
+
+    box-shadow: 4px 12px 20px #49302b44;
+
+}
+
+
+/* ==========================================
+   MODALIDADES Y DIFICULTADES
+========================================== */
+
+.bg-mode-options {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+    max-width: 750px;
+
+    margin: 0 auto;
+
+}
+
+.bg-difficulty-options {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+}
+
+.bg-mode-card,
+.bg-difficulty-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 135px;
+
+    padding: 20px 15px;
+
+    background: var(--bg-ivory);
+
+    border: 4px double var(--bg-gold);
+
+    color: var(--bg-chocolate);
+
+    cursor: pointer;
+
+    transition:
+        background .2s,
+        transform .2s,
+        box-shadow .2s;
+
+}
+
+.bg-mode-card:hover,
+.bg-difficulty-card:hover {
+
+    transform: translateY(-3px);
+
+    background: #f7e5e1;
+
+    box-shadow: 0 5px 10px #49302b22;
+
+}
+
+.bg-mode-card.selected,
+.bg-difficulty-card.selected {
+
+    background:
+
+        radial-gradient(
+            ellipse at center,
+            #81445a,
+            #591d35
+        );
+
+    color: var(--bg-ivory);
+
+    border-color: var(--bg-light-gold);
+
+    box-shadow: 0 4px 10px #591d3533;
+
+}
+
+.bg-option-symbol {
+
+    font-size: 25px;
+
+    color: var(--bg-gold);
+
+    letter-spacing: 4px;
+
+}
+
+.bg-option-name {
+
+    font-size: 18px;
+
+    font-weight: normal;
+
+}
+
+.bg-option-description {
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    opacity: .85;
+
+}
+
+
+/* ==========================================
+   COLECCIÓN DE RECOMPENSAS
+========================================== */
+
+.bg-reward-collection {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+
+    max-width: 720px;
+
+    margin: 0 auto 35px;
+
+}
+
+.bg-reward-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 20px 12px;
+
+    border: 3px double var(--bg-gold);
+
+    background: #e9ddc8;
+
+}
+
+.bg-reward-card canvas {
+
+    width: 100%;
+
+    max-width: 110px;
+
+    height: auto;
+
+    opacity: .5;
+
+    filter: sepia(.5) saturate(.5);
+
+}
+
+.bg-reward-card:not(.unlocked)::after {
+
+    content: "✦";
+
+    position: absolute;
+
+    top: 7px;
+    right: 10px;
+
+    color: var(--bg-dark-gold);
+
+}
+
+.bg-reward-card.unlocked {
+
+    background: var(--bg-ivory);
+
+    box-shadow: 0 0 15px #b49a6833;
+
+}
+
+.bg-reward-card.unlocked canvas {
+
+    opacity: 1;
+
+    filter: none;
+
+}
+
+.bg-reward-name {
+
+    font-size: 14px;
+
+    font-weight: normal;
+
+    color: var(--bg-burgundy);
+
+}
+
+.bg-reward-status {
+
+    font-size: 11px;
+
+    font-style: italic;
+
+    color: var(--bg-wood);
+
+}
+
+.bg-reward-card.unlocked .bg-reward-status {
+
+    color: var(--bg-dark-olive);
+
+}
+
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.bg-primary-button {
+
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    border: 4px double var(--bg-light-gold);
+
+    background: var(--bg-burgundy);
+
+    color: var(--bg-ivory);
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 8px #49302b22;
+
+    transition:
+        transform .2s,
+        background .2s;
+
+}
+
+.bg-primary-button:hover {
+
+    background: var(--bg-wine);
+
+    transform: translateY(-2px);
+
+}
+
+.bg-primary-button:active {
+
+    transform: translateY(1px);
+
+}
+
+.bg-secondary-button {
+
+    padding: 9px 17px;
+
+    background: var(--bg-ivory);
+
+    color: var(--bg-burgundy);
+
+    border: 3px double var(--bg-gold);
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: background .2s;
+
+}
+
+.bg-secondary-button:hover {
+
+    background: var(--bg-light-pink);
+
+}
+
+.butterfly-garden button:focus-visible {
+
+    outline: 3px solid var(--bg-wine);
+
+    outline-offset: 4px;
+
+}
+
+.bg-game-controls {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ==========================================
+   TARJETAS DE JUGADORES
+========================================== */
+
+.bg-players {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin: 25px 0;
+
+}
+
+.bg-player-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 5px;
+
+    padding: 20px 15px;
+
+    min-width: 0;
+
+    border: 4px double var(--bg-gold);
+
+    transition:
+        box-shadow .3s,
+        border-color .3s;
+
+}
+
+.bg-player-rose {
+
+    background:
+
+        radial-gradient(
+            ellipse at center,
+            #fff4e5,
+            #efd2d5
+        );
+
+}
+
+.bg-player-burgundy {
+
+    background:
+
+        radial-gradient(
+            ellipse at center,
+            #f7e5e1,
+            #c18d9a
+        );
+
+}
+
+.bg-player-card::before,
+.bg-player-card::after {
+
+    position: absolute;
+
+    top: 10px;
+
+    content: "❦";
+
+    color: var(--bg-gold);
+
+    font-size: 18px;
+
+}
+
+.bg-player-card::before {
+
+    left: 12px;
+
+}
+
+.bg-player-card::after {
+
+    right: 12px;
+
+}
+
+.bg-player-burgundy::before,
+.bg-player-burgundy::after {
+
+    content: "♥";
+
+    color: var(--bg-burgundy);
+
+}
+
+.bg-player-card.active {
+
+    border-color: var(--bg-burgundy);
+
+    box-shadow:
+
+        0 0 0 2px var(--bg-light-gold),
+
+        0 0 20px #b49a6844;
+
+}
+
+.bg-player-card canvas {
+
+    width: 60px;
+
+    height: auto;
+
+    margin-bottom: 5px;
+
+    box-shadow: 2px 3px 5px #49302b22;
+
+}
+
+.bg-player-name {
+
+    max-width: 100%;
+
+    overflow-wrap: anywhere;
+
+    margin: 5px 0;
+
+    font-size: 22px;
+
+    font-weight: normal;
+
+    color: var(--bg-burgundy);
+
+}
+
+.bg-player-score {
+
+    font-size: 32px;
+
+    font-weight: normal;
+
+    color: var(--bg-burgundy);
+
+}
+
+.bg-score-label {
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+}
+
+.bg-player-attempts {
+
+    margin-top: 5px;
+
+    font-size: 12px;
+
+    color: var(--bg-wood);
+
+}
+
+.bg-player-status {
+
+    min-height: 20px;
+
+    margin-top: 5px;
+
+    font-size: 13px;
+
+    font-style: italic;
+
+    color: var(--bg-burgundy);
+
+}
+
+
+/* ==========================================
+   ESTADÍSTICAS
+========================================== */
+
+.bg-stats {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin: 20px 0;
+
+}
+
+.bg-stat {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 15px 8px;
+
+    background: var(--bg-ivory);
+
+    border: 3px double var(--bg-gold);
+
+}
+
+.bg-stat-label {
+
+    color: var(--bg-wood);
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+}
+
+.bg-stat-value {
+
+    color: var(--bg-burgundy);
+
+    font-size: 23px;
+
+    font-weight: normal;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* ==========================================
+   BARRA DE PROGRESO
+========================================== */
+
+.bg-progress {
+
+    width: 100%;
+
+    height: 15px;
+
+    padding: 2px;
+
+    background: #e3d0b6;
+
+    border: 1px solid var(--bg-gold);
+
+}
+
+.bg-progress-bar {
+
+    width: 0;
+
+    height: 100%;
+
+    background:
+
+        repeating-linear-gradient(
+            45deg,
+            #591d35 0,
+            #591d35 8px,
+            #81445a 8px,
+            #81445a 16px
+        );
+
+    transition: width .5s ease;
+
+}
+
+
+/* ==========================================
+   INDICADOR DE TURNO
+========================================== */
+
+.bg-turn-panel {
+
+    margin: 25px auto;
+
+    padding: 20px 15px;
+
+    background:
+
+        repeating-linear-gradient(
+            90deg,
+            #f5e9d6 0,
+            #f5e9d6 12px,
+            #f1e3ce 12px,
+            #f1e3ce 24px
+        );
+
+    border: 3px double var(--bg-gold);
+
+}
+
+.bg-turn-label {
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--bg-wine);
+
+}
+
+.bg-turn-name {
+
+    margin: 8px 0 12px;
+
+    color: var(--bg-burgundy);
+
+    font-size: 28px;
+
+    font-weight: normal;
+
+    overflow-wrap: anywhere;
+
+}
+
+.bg-game-message {
+
+    min-height: 24px;
+
+    margin: 5px 0;
+
+    color: var(--bg-chocolate);
+
+    font-size: 14px;
+
+    font-style: italic;
+
+    line-height: 1.6;
+
+}
+
+.bg-game-message[data-type="success"] {
+
+    color: var(--bg-dark-olive);
+
+}
+
+.bg-game-message[data-type="warning"] {
+
+    color: var(--bg-burgundy);
+
+}
+
+
+/* ==========================================
+   TABLERO DEL MEMORAMA
+
+   TERCIOPELO Y MARCO DE MADERA
+========================================== */
+
+.bg-memory-board {
+
+    --memory-columns: 4;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(var(--memory-columns), minmax(0, 1fr));
+
+    gap: 12px;
+
+    width: 100%;
+
+    max-width: 800px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    background:
+
+        radial-gradient(
+            ellipse at center,
+            #788064,
+            #505a43
+        );
+
+    border: 8px ridge var(--bg-gold);
+
+    outline: 3px solid var(--bg-chocolate);
+
+    box-shadow:
+
+        inset 0 0 25px #261c2255,
+
+        0 7px 15px #49302b33;
+
+}
+
+.bg-memory-board[data-difficulty="easy"] {
+
+    max-width: 620px;
+
+}
+
+.bg-memory-board[data-difficulty="medium"] {
+
+    max-width: 750px;
+
+}
+
+.bg-memory-board[data-difficulty="hard"] {
+
+    max-width: 850px;
+
+}
+
+
+/* ==========================================
+   CARTAS INTERACTIVAS
+========================================== */
+
+.bg-memory-card {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    aspect-ratio: 3 / 4;
+
+    padding: 0;
+
+    margin: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    perspective: 900px;
+
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+
+    touch-action: manipulation;
+
+    transition: transform .2s ease;
+
+}
+
+.bg-memory-card:not(:disabled):hover {
+
+    transform: translateY(-5px);
+
+    z-index: 2;
+
+}
+
+.bg-memory-card:not(:disabled):active {
+
+    transform: scale(.96);
+
+}
+
+.bg-memory-card:disabled {
+
+    cursor: default;
+
+    opacity: 1;
+
+}
+
+.bg-card-inner {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 100%;
+
+    transform-style: preserve-3d;
+
+    transition: transform .55s cubic-bezier(.2,.7,.3,1);
+
+}
+
+.bg-memory-card.revealed .bg-card-inner {
+
+    transform: rotateY(180deg);
+
+}
+
+
+/* ==========================================
+   CARAS DE LAS CARTAS
+========================================== */
+
+.bg-card-face {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    backface-visibility: hidden;
+
+    -webkit-backface-visibility: hidden;
+
+    box-shadow: 3px 4px 5px #261c2244;
+
+}
+
+.bg-card-back {
+
+    transform: rotateY(0deg);
+
+}
+
+.bg-card-front {
+
+    transform: rotateY(180deg);
+
+}
+
+.bg-card-face canvas {
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+.bg-memory-card:not(:disabled):hover .bg-card-back {
+
+    box-shadow:
+
+        0 0 0 2px var(--bg-light-gold),
+
+        0 5px 12px #261c2255;
+
+}
+
+
+/* ==========================================
+   PAREJAS ENCONTRADAS
+========================================== */
+
+.bg-match-mark {
+
+    position: absolute;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    right: 4%;
+
+    bottom: 4%;
+
+    width: 28%;
+
+    aspect-ratio: 1;
+
+    border-radius: 50%;
+
+    background: var(--bg-burgundy);
+
+    border: 2px solid var(--bg-light-gold);
+
+    color: var(--bg-ivory);
+
+    font-size: clamp(10px, 2vw, 23px);
+
+    opacity: 0;
+
+    transform: scale(.3);
+
+    transition:
+
+        opacity .3s,
+
+        transform .3s;
+
+}
+
+.bg-memory-card.matched .bg-match-mark {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+}
+
+.bg-memory-card.matched .bg-card-front {
+
+    box-shadow:
+
+        0 0 0 2px var(--bg-light-gold),
+
+        0 0 12px #e4cea066;
+
+    animation: bg-match-glow .7s ease;
+
+}
+
+.bg-memory-card.matched-rose .bg-match-mark {
+
+    background: var(--bg-rose);
+
+    color: var(--bg-dark-wine);
+
+}
+
+.bg-memory-card.matched-burgundy .bg-match-mark {
+
+    background: var(--bg-burgundy);
+
+    color: var(--bg-ivory);
+
+}
+
+@keyframes bg-match-glow {
+
+    0% {
+
+        filter: brightness(1);
+
+    }
+
+    40% {
+
+        filter: brightness(1.25);
+
+        box-shadow: 0 0 22px #fff4e5;
+
+    }
+
+    100% {
+
+        filter: brightness(1);
+
+    }
+
+}
+
+.bg-game-hint {
+
+    margin: 20px 0 5px;
+
+    color: var(--bg-wood);
+
+    font-size: 13px;
+
+    font-style: italic;
+
+}
+
+
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+
+.bg-footer {
+
+    padding: 25px 15px;
+
+    border-top: 3px double var(--bg-gold);
+
+    text-align: center;
+
+    background: #e9d8bb;
+
+}
+
+.bg-footer p {
+
+    margin: 10px 0;
+
+    font-size: 14px;
+
+    font-style: italic;
+
+    color: var(--bg-burgundy);
+
+}
+
+.bg-footer small {
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--bg-wood);
+
+}
+
+
+/* ==========================================
+   CELEBRACIÓN DE VICTORIA
+========================================== */
+
+.bg-victory-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 10000;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    background: #261c22bb;
+
+    backdrop-filter: blur(3px);
+
+    animation: bg-overlay-in .4s ease;
+
+}
+
+.bg-victory-panel {
+
+    position: relative;
+
+    width: min(100%, 480px);
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 30px 25px;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            ellipse at top,
+            #fff4e5,
+            #e9d8bb
+        );
+
+    border: 7px double var(--bg-gold);
+
+    outline: 3px solid var(--bg-burgundy);
+
+    box-shadow: 0 15px 60px #261c2277;
+
+    animation: bg-victory-in .6s ease;
+
+}
+
+.bg-victory-butterflies {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 5px 0 20px;
+
+}
+
+.bg-victory-butterflies canvas {
+
+    width: 60px;
+
+    height: auto;
+
+    box-shadow: 2px 4px 6px #49302b33;
+
+    animation: bg-butterfly-float 3s ease-in-out infinite;
+
+}
+
+.bg-victory-butterflies canvas:nth-child(1) {
+
+    rotate: -12deg;
+
+}
+
+.bg-victory-butterflies canvas:nth-child(2) {
+
+    width: 75px;
+
+    animation-delay: -.7s;
+
+}
+
+.bg-victory-butterflies canvas:nth-child(3) {
+
+    rotate: 12deg;
+
+    animation-delay: -1.4s;
+
+}
+
+.bg-victory-symbol {
+
+    font-size: 35px;
+
+    color: var(--bg-gold);
+
+}
+
+.bg-victory-title {
+
+    margin: 12px 0;
+
+    color: var(--bg-burgundy);
+
+    font-size: 32px;
+
+    font-weight: normal;
+
+}
+
+.bg-victory-message {
+
+    margin: 10px 0 20px;
+
+    font-size: 14px;
+
+    font-style: italic;
+
+    line-height: 1.6;
+
+    color: var(--bg-wood);
+
+}
+
+
+/* ==========================================
+   RESULTADOS DE VICTORIA
+========================================== */
+
+.bg-victory-results {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+
+    margin: 20px 0;
+
+}
+
+.bg-victory-stat {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    padding: 13px;
+
+    border: 1px solid var(--bg-gold);
+
+    background: var(--bg-ivory);
+
+}
+
+.bg-victory-stat small {
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    color: var(--bg-wood);
+
+}
+
+.bg-victory-stat strong {
+
+    font-size: 23px;
+
+    font-weight: normal;
+
+    color: var(--bg-burgundy);
+
+}
+
+.bg-new-record {
+
+    padding: 10px;
+
+    background: #e4cea055;
+
+    border-top: 1px solid var(--bg-gold);
+
+    border-bottom: 1px solid var(--bg-gold);
+
+    color: var(--bg-burgundy);
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================
+   RECOMPENSA DESBLOQUEADA
+========================================== */
+
+.bg-victory-reward {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 20px 15px;
+
+    margin: 20px 0;
+
+    border: 4px double var(--bg-gold);
+
+    background: var(--bg-ivory);
+
+}
+
+.bg-reward-heading {
+
+    color: var(--bg-dark-gold);
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+}
+
+.bg-victory-reward canvas {
+
+    width: 115px;
+
+    height: auto;
+
+    animation: bg-butterfly-float 3s ease-in-out infinite;
+
+}
+
+.bg-victory-reward .bg-reward-name {
+
+    font-size: 19px;
+
+}
+
+.bg-reward-description {
+
+    margin: 0;
+
+    color: var(--bg-wood);
+
+    font-size: 13px;
+
+    font-style: italic;
+
+    line-height: 1.6;
+
+}
+
+.bg-victory-actions {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+}
+
+
+/* ==========================================
+   ANIMACIONES
+========================================== */
+
+@keyframes bg-overlay-in {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+@keyframes bg-victory-in {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(25px) scale(.94);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+@keyframes bg-butterfly-float {
+
+    0%, 100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-7px);
+
+    }
+
+}
+
+
+/* ==========================================
+   TABLETS
+========================================== */
+
+@media (max-width: 850px) {
+
+    .bg-content {
+
+        padding: 25px 20px;
+
+    }
+
+    .bg-scene {
+
+        margin: 0 16px;
+
+    }
+
+    .bg-memory-board {
+
+        padding: 18px;
+
+        gap: 9px;
+
+    }
+
+    .bg-option-name {
+
+        font-size: 16px;
+
+    }
+
+}
+
+
+/* ==========================================
+   CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+
+    .butterfly-garden {
+
+        width: 97%;
+
+        margin: 15px auto;
+
+        border-width: 5px;
+
+    }
+
+    .bg-header {
+
+        padding: 65px 12px 20px;
+
+    }
+
+    .bg-back {
+
+        top: 12px;
+
+        left: 12px;
+
+        font-size: 10px;
+
+        padding: 7px 10px;
+
+    }
+
+    .bg-title {
+
+        font-size: 34px;
+
+    }
+
+    .bg-subtitle {
+
+        font-size: 12px;
+
+    }
+
+    .bg-scene {
+
+        margin: 0 8px;
+
+        border-width: 4px;
+
+    }
+
+    .bg-bunny {
+
+        width: 19%;
+
+        bottom: 4%;
+
+    }
+
+    .bg-bunny-rosie {
+
+        left: 25%;
+
+    }
+
+    .bg-bunny-cherry {
+
+        right: 25%;
+
+    }
+
+    .bg-bunny-name {
+
+        padding: 2px 5px;
+
+        font-size: 9px;
+
+    }
+
+    .bg-content {
+
+        padding: 25px 12px;
+
+    }
+
+    .bg-collection-preview {
+
+        gap: 5px;
+
+        padding: 15px 0 25px;
+
+    }
+
+    .bg-mode-options {
+
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+
+    }
+
+    .bg-difficulty-options {
+
+        gap: 7px;
+
+    }
+
+    .bg-mode-card,
+    .bg-difficulty-card {
+
+        padding: 12px 6px;
+
+        min-height: 110px;
+
+    }
+
+    .bg-option-name {
+
+        font-size: 13px;
+
+    }
+
+    .bg-option-description {
+
+        font-size: 10px;
+
+    }
+
+    .bg-option-symbol {
+
+        font-size: 19px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .bg-small-title {
+
+        font-size: 17px;
+
+        gap: 7px;
+
+    }
+
+    .bg-small-title::before,
+    .bg-small-title::after {
+
+        width: 20px;
+
+    }
+
+    .bg-reward-collection {
+
+        gap: 7px;
+
+    }
+
+    .bg-reward-card {
+
+        padding: 12px 5px;
+
+    }
+
+    .bg-reward-name {
+
+        font-size: 11px;
+
+    }
+
+    .bg-reward-status {
+
+        font-size: 9px;
+
+    }
+
+    .bg-players {
+
+        gap: 10px;
+
+    }
+
+    .bg-player-card {
+
+        padding: 15px 7px;
+
+    }
+
+    .bg-player-name {
+
+        font-size: 19px;
+
+    }
+
+    .bg-player-score {
+
+        font-size: 26px;
+
+    }
+
+    .bg-player-card canvas {
+
+        width: 45px;
+
+    }
+
+    .bg-stats {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+
+    }
+
+    .bg-stat-value {
+
+        font-size: 20px;
+
+    }
+
+    .bg-memory-board {
+
+        padding: 9px;
+
+        gap: 5px;
+
+        border-width: 5px;
+
+    }
+
+    .bg-memory-card:not(:disabled):hover {
+
+        transform: none;
+
+    }
+
+    .bg-match-mark {
+
+        border-width: 1px;
+
+        font-size: 11px;
+
+    }
+
+    .bg-victory-panel {
+
+        padding: 20px 15px;
+
+    }
+
+    .bg-victory-title {
+
+        font-size: 25px;
+
+    }
+
+}
+
+
+/* ==========================================
+   PANTALLAS MUY PEQUEÑAS
+========================================== */
+
+@media (max-width: 360px) {
+
+    .bg-content {
+
+        padding: 20px 8px;
+
+    }
+
+    .bg-memory-board {
+
+        padding: 5px;
+
+        gap: 3px;
+
+    }
+
+    .bg-difficulty-options {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .bg-reward-collection {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .bg-reward-card canvas {
+
+        max-width: 85px;
+
+    }
+
+    .bg-primary-button {
+
+        padding: 12px 18px;
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+/* ==========================================
+   ACCESIBILIDAD
+
+   RESPETAR MOVIMIENTO REDUCIDO
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .butterfly-garden *,
+    .butterfly-garden *::before,
+    .butterfly-garden *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+}
