@@ -1,0 +1,4 @@
+VERSIÓN 4 — actualización de prueba
+Ludo en línea vuelve a utilizar la interfaz gráfica de la V2: tablero, pastelería, personajes, dado animado y controles originales. Los juegos locales conservan sus interfaces V2. Los otros juegos en línea todavía utilizan sus interfaces V3.
+Se agrega comprobación de presencia mediante señales periódicas y cierre de partida compartida al volver al pueblo. Si una sala queda ocupada, crear otra sala con un código nuevo. No se cambia Firebase ni sus reglas.
+Para publicar, extraer ZIP y reemplazar archivos del repositorio manteniendo games/ y sus tres archivos. Ambos jugadores deben recargar la página. Probar en dos dispositivos antes de dar por validado el multijugador. Se verificó sintaxis JavaScript, no se realizó una prueba real con Firebase.

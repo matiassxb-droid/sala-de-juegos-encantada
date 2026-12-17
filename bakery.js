@@ -32,7 +32,11 @@ const VintageBakery = (() => {
     let listeners = [];
     let animationStops = [];
     let clock = null;
-    let diceValue = 1;
+    let diceValue = 1, onlineMode = false, lastOnlineRoll = -1, diceAnimation = null;
+    const gameState = () => onlineMode ? Online.ludoState() : SweetRoyalLudo.getState();
+    const rollAction = () => onlineMode ? Online.rollLudo() : SweetRoyalLudo.rollDice();
+    const move = id => onlineMode ? Online.moveLudo(id) : SweetRoyalLudo.moveToken(id);
+
 
     const reducedMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)"
@@ -1052,9 +1056,7 @@ const VintageBakery = (() => {
 
                     () => {
 
-                        SweetRoyalLudo.moveToken(
-                            token.id
-                        );
+                        move(token.id);
 
                     }
 
@@ -1254,7 +1256,7 @@ const VintageBakery = (() => {
 
             () => {
 
-                SweetRoyalLudo.rollDice();
+                rollAction();
 
             }
 
@@ -1416,7 +1418,7 @@ const VintageBakery = (() => {
 
     function updateInterface() {
 
-        const state = SweetRoyalLudo.getState();
+        const state = gameState();
 
         if (!state || !container) return;
 
@@ -1431,7 +1433,7 @@ const VintageBakery = (() => {
             "Turno " + state.turnNumber;
 
         elements.roll.disabled =
-            state.phase !== "waiting-roll";
+            state.phase !== "waiting-roll" || (onlineMode && state.currentPlayer !== Online.seat);
 
         elements.roll.textContent =
 
@@ -1498,7 +1500,7 @@ const VintageBakery = (() => {
         if (elements.choices) {
             elements.choices.replaceChildren();
             if (state.phase === "waiting-token") player.tokens.filter(t => state.validTokens.includes(t.id)).forEach(t => {
-                elements.choices.append(button("bakery-choice", "Pastelito " + t.number, () => SweetRoyalLudo.moveToken(t.id)));
+                elements.choices.append(button("bakery-choice", "Pastelito " + t.number, () => move(t.id)));
             });
         }
         updateCountdown();
@@ -1764,7 +1766,7 @@ const VintageBakery = (() => {
 
     function updateCountdown() {
         if (!elements.countdown) return;
-        const seconds = SweetRoyalLudo.getRemainingSeconds();
+        const seconds = onlineMode ? Math.max(0,Math.ceil(((gameState()?.deadline||Online.now())-Online.now())/1000)) : SweetRoyalLudo.getRemainingSeconds();
         elements.countdown.textContent = seconds === null ? "Tiempo en pausa durante la animación" : "Tiempo para decidir: " + seconds + " s";
         elements.countdown.classList.toggle("urgent", seconds !== null && seconds <= 5);
     }
@@ -1781,7 +1783,7 @@ const VintageBakery = (() => {
 
                 SweetRoyalLudo.formatTime(
 
-                    SweetRoyalLudo.getElapsedSeconds()
+                    onlineMode ? Math.max(0,Math.floor((Online.now()-(gameState()?.startedAt||Online.now()))/1000)) : SweetRoyalLudo.getElapsedSeconds()
 
                 );
 
@@ -1995,7 +1997,7 @@ const VintageBakery = (() => {
 
     function restartGame(confirmRestart = true) {
 
-        const state = SweetRoyalLudo.getState();
+        const state = gameState();
 
         if (
 
@@ -2029,7 +2031,7 @@ const VintageBakery = (() => {
 
         elements.timer.textContent = "00:00";
 
-        SweetRoyalLudo.restart();
+        if(onlineMode) Online.restartLudo(); else SweetRoyalLudo.restart();
 
         startClock();
 
@@ -2041,7 +2043,7 @@ const VintageBakery = (() => {
 
     function requestExit() {
 
-        const state = SweetRoyalLudo.getState();
+        const state = gameState();
 
         if (
 
@@ -2181,6 +2183,7 @@ const VintageBakery = (() => {
         }
 
         exitCallback = options.onExit || null;
+        onlineMode = !!options.online; lastOnlineRoll=-1;
 
         elements = {};
 
@@ -2195,7 +2198,7 @@ const VintageBakery = (() => {
 
         host.append(container);
 
-        const state = SweetRoyalLudo.start({
+        const state = onlineMode ? Online.ludoState() : SweetRoyalLudo.start({
 
             playerOne: BunnyCharacters.roseBunny.name,
 
@@ -2223,7 +2226,7 @@ const VintageBakery = (() => {
 
         );
 
-        connectEvents();
+        if(!onlineMode) connectEvents();
 
         createTokens(state);
 
@@ -2283,7 +2286,9 @@ const VintageBakery = (() => {
 
         animationStops = [];
 
-        SweetRoyalLudo.destroy();
+        clearInterval(diceAnimation); diceAnimation=null;
+        if(!onlineMode) SweetRoyalLudo.destroy();
+        onlineMode=false;
 
         tokenElements.clear();
 
@@ -2311,8 +2316,9 @@ const VintageBakery = (() => {
        API PÚBLICA
     ====================================== */
 
+    function refreshOnline(){if(!onlineMode||!container)return;const s=gameState();if(!s)return;updateInterface();const count=s.players.reduce((n,p)=>n+p.rolls,0);if(count!==lastOnlineRoll){clearInterval(diceAnimation);lastOnlineRoll=count;if(s.dice&&count>0){let frames=0;elements.dice.classList.add('rolling');diceAnimation=setInterval(()=>{if(++frames>=7){clearInterval(diceAnimation);elements.dice.classList.remove('rolling');updateDice(s.dice);}else updateDice(1+Math.floor(Math.random()*6));},80);}else updateDice(1);}showMessage(s.phase==='finished'?'¡Partida terminada! Ganó '+s.players[s.winner].name:s.currentPlayer!==Online.seat?'Esperando a '+s.players[s.currentPlayer].name+'…':s.phase==='waiting-token'?'Elegí un pastelito resaltado.':'Es tu turno. ¡Lanzá el dado!');}
     return {
-
+        refreshOnline,
         open,
 
         close,
